@@ -1,17 +1,17 @@
 {
   "apps": [
     {
-      "downloadURL": "https://drive.google.com/uc?export=download&id=16Vl12LDjKC5LFE6dHPd8qCV6sLAJ7aQg",
+      "downloadURL": "https://drive.google.com/uc?export=download&id=1Ng2uwZ7cdudMYztqbpX03PYdpF9EEvsb",
       "iconURL": "https://kun-5201.github.io/kun-appstore/limi-icon.png",
       "isLanZouCloud": "0",
       "lock": "0",
       "name": "limi",
-      "size": 41994013,
+      "size": 42155109,
       "tintColor": "",
       "type": 1,
       "version": "1.0.14",
-      "versionDate": "2026-12-09T09:32:00+08:00",
-      "versionDescription": "返回键进顶栏、跟控制条一起藏、没玻璃圆底、12pt 跟标题同高对齐；全屏左右滑动控制进度；图标换深底新版。需 iOS 16.2+，未签名，用全能签自签安装。"
+      "versionDate": "2026-12-10T02:15:00+08:00",
+      "versionDescription": "影视搜索接橘子 4K（自建4K-3 真 4K，HEVC，VLC 软解），播不了自动换 NN蓝光；我的页底部显示版本号。需 iOS 16.2+，未签名，用全能签自签安装。"
     },
     {
       "name": "kunzt",
