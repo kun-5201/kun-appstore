@@ -1,17 +1,17 @@
 {
   "apps": [
     {
-      "downloadURL": "https://drive.google.com/uc?export=download&id=1t9Mw3LzyfCxC7xt-66NpeWuJo06Hib5C",
+      "downloadURL": "https://drive.google.com/uc?export=download&id=1E-qcxOiEUOMG5UDdYUUUPdQ-XT92nHM3",
       "iconURL": "https://kun-5201.github.io/kun-appstore/limi-icon-dark.png",
       "isLanZouCloud": "0",
       "lock": "0",
       "name": "limi",
-      "size": 42154771,
+      "size": 42176184,
       "tintColor": "",
       "type": 1,
-      "version": "1.0.15",
-      "versionDate": "2026-12-10T04:18:02+08:00",
-      "versionDescription": "首页只留推荐、动漫、Netflix、电影、电视剧；推荐按观看排行；影视源保存修复；提示全删；播放黑屏修复；轮播换成哲风壁纸视频，30 秒换一次。需 iOS 16.2+，未签名，用全能签自签安装。"
+      "version": "1.0.16",
+      "versionDate": "2026-12-10T05:56:07+08:00",
+      "versionDescription": "轮播换成哲风壁纸 4K 原画质（静默自动验证，token 在“我的”页粘贴，只存本机）；其他不变。需 iOS 16.2+，未签名，用全能签自签安装。"
     },
     {
       "name": "kunzt",
