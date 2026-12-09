@@ -2,7 +2,7 @@
   "apps": [
     {
       "downloadURL": "https://drive.google.com/uc?export=download&id=1Ng2uwZ7cdudMYztqbpX03PYdpF9EEvsb",
-      "iconURL": "https://kun-5201.github.io/kun-appstore/limi-icon.png",
+      "iconURL": "https://kun-5201.github.io/kun-appstore/limi-icon-dark.png",
       "isLanZouCloud": "0",
       "lock": "0",
       "name": "limi",
@@ -32,6 +32,6 @@
   "name": "kun 软件源",
   "payURL": "",
   "sourceURL": "https://kun-5201.github.io/kun-appstore/appstore.json",
-  "sourceicon": "https://kun-5201.github.io/kun-appstore/source-icon.png",
+  "sourceicon": "https://kun-5201.github.io/kun-appstore/source-icon-girl.png",
   "unlockURL": ""
 }
