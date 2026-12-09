@@ -1,17 +1,17 @@
 {
   "apps": [
     {
-      "downloadURL": "https://drive.google.com/uc?export=download&id=1Ng2uwZ7cdudMYztqbpX03PYdpF9EEvsb",
+      "downloadURL": "https://drive.google.com/uc?export=download&id=1QREgqLfAj87WiYbVXo03ES5--9aLPksf",
       "iconURL": "https://kun-5201.github.io/kun-appstore/limi-icon-dark.png",
       "isLanZouCloud": "0",
       "lock": "0",
       "name": "limi",
-      "size": 42155109,
+      "size": 42169708,
       "tintColor": "",
       "type": 1,
       "version": "1.0.14",
-      "versionDate": "2026-12-10T02:15:00+08:00",
-      "versionDescription": "影视搜索接橘子 4K（自建4K-3 真 4K，HEVC，VLC 软解），播不了自动换 NN蓝光；我的页底部显示版本号。需 iOS 16.2+，未签名，用全能签自签安装。"
+      "versionDate": "2026-12-10T03:25:35+08:00",
+      "versionDescription": "电影、电视剧移到国漫后面，点按直接出列表；播不了自动换线；搜索封面修复；App 里不再显示来源。需 iOS 16.2+，未签名，用全能签自签安装。"
     },
     {
       "name": "kunzt",
