@@ -20,4 +20,4 @@
 
 ## 更新
 
-新版 IPA 发到 Release 后，改 `appstore.json` 里的 `version` / `versionDate` / `versionDescription` / `downloadURL` / `size` 即可，用户在全能签里刷新源就能看到。
+新版 IPA 传到 Drive 后，改 `appstore.json` 里的 `version` / `versionDate` / `versionDescription` / `downloadURL` / `size` 即可，用户在全能签里刷新源就能看到。
