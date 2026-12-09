@@ -1,17 +1,17 @@
 {
   "apps": [
     {
-      "downloadURL": "https://drive.google.com/uc?export=download&id=1QREgqLfAj87WiYbVXo03ES5--9aLPksf",
+      "downloadURL": "https://drive.google.com/uc?export=download&id=1t9Mw3LzyfCxC7xt-66NpeWuJo06Hib5C",
       "iconURL": "https://kun-5201.github.io/kun-appstore/limi-icon-dark.png",
       "isLanZouCloud": "0",
       "lock": "0",
       "name": "limi",
-      "size": 42169708,
+      "size": 42154771,
       "tintColor": "",
       "type": 1,
-      "version": "1.0.14",
-      "versionDate": "2026-12-10T03:25:35+08:00",
-      "versionDescription": "电影、电视剧移到国漫后面，点按直接出列表；播不了自动换线；搜索封面修复；App 里不再显示来源。需 iOS 16.2+，未签名，用全能签自签安装。"
+      "version": "1.0.15",
+      "versionDate": "2026-12-10T04:18:02+08:00",
+      "versionDescription": "首页只留推荐、动漫、Netflix、电影、电视剧；推荐按观看排行；影视源保存修复；提示全删；播放黑屏修复；轮播换成哲风壁纸视频，30 秒换一次。需 iOS 16.2+，未签名，用全能签自签安装。"
     },
     {
       "name": "kunzt",
