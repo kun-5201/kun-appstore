@@ -1,1 +1,24 @@
-{"apps":[{"downloadURL":"https://github.com/kun-5201/kun-appstore/releases/download/v1.0.13/limi-1.0.13.ipa","iconURL":"https://kun-5201.github.io/kun-appstore/limi-icon.png","isLanZouCloud":"0","lock":"0","name":"limi","size":42731413,"tintColor":"","type":1,"version":"1.0.13","versionDate":"2026-12-09T08:50:00+08:00","versionDescription":"动漫共和国原生 App：全屏真转方向贴满四边、回后台自动暂停、比例自动/铺满/适应/拉伸四档、选集盖视频右侧。需 iOS 16.2+，未签名，用全能签自签安装。"}],"identifier":"kun-appstore","message":"kun 的软件合集，先只放 limi。未签名 IPA，用全能签自签安装。","name":"kun 软件源","payURL":"","sourceURL":"https://kun-5201.github.io/kun-appstore/appstore.json","sourceicon":"https://kun-5201.github.io/kun-appstore/limi-icon.png","unlockURL":""}
+{
+  "apps": [
+    {
+      "downloadURL": "https://drive.google.com/uc?export=download&id=1AEMECR00WIodfWNOA3bGb8pbfKA1Ncak",
+      "iconURL": "https://kun-5201.github.io/kun-appstore/limi-icon.png",
+      "isLanZouCloud": "0",
+      "lock": "0",
+      "name": "limi",
+      "size": 42735839,
+      "tintColor": "",
+      "type": 1,
+      "version": "1.0.13",
+      "versionDate": "2026-12-09T08:50:00+08:00",
+      "versionDescription": "动漫共和国原生 App：全屏真转方向贴满四边、回后台自动暂停、比例自动/铺满/适应/拉伸四档、选集盖视频右侧。需 iOS 16.2+，未签名，用全能签自签安装。"
+    }
+  ],
+  "identifier": "kun-appstore",
+  "message": "kun 的软件合集，先只放 limi。未签名 IPA，用全能签自签安装。",
+  "name": "kun 软件源",
+  "payURL": "",
+  "sourceURL": "https://kun-5201.github.io/kun-appstore/appstore.json",
+  "sourceicon": "https://kun-5201.github.io/kun-appstore/limi-icon.png",
+  "unlockURL": ""
+}
