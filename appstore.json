@@ -1,17 +1,17 @@
 {
   "apps": [
     {
-      "downloadURL": "https://drive.google.com/uc?export=download&id=1AEMECR00WIodfWNOA3bGb8pbfKA1Ncak",
+      "downloadURL": "https://drive.google.com/uc?export=download&id=16Vl12LDjKC5LFE6dHPd8qCV6sLAJ7aQg",
       "iconURL": "https://kun-5201.github.io/kun-appstore/limi-icon.png",
       "isLanZouCloud": "0",
       "lock": "0",
       "name": "limi",
-      "size": 42735839,
+      "size": 41994013,
       "tintColor": "",
       "type": 1,
-      "version": "1.0.13",
-      "versionDate": "2026-12-09T08:50:00+08:00",
-      "versionDescription": "动漫共和国原生 App：全屏真转方向贴满四边、回后台自动暂停、比例自动/铺满/适应/拉伸四档、选集盖视频右侧。需 iOS 16.2+，未签名，用全能签自签安装。"
+      "version": "1.0.14",
+      "versionDate": "2026-12-09T09:32:00+08:00",
+      "versionDescription": "返回键进顶栏、跟控制条一起藏、没玻璃圆底、12pt 跟标题同高对齐；全屏左右滑动控制进度；图标换深底新版。需 iOS 16.2+，未签名，用全能签自签安装。"
     }
   ],
   "identifier": "kun-appstore",

@@ -15,7 +15,7 @@
 
 - `appstore.json`：源文件，酷卡同款格式，`lock: 0`，直接下载
 - `limi-icon.png`：limi 图标，1024px
-- IPA 不进仓库，走 Google Drive 直链：`limi-1.0.13.ipa`（42,735,839 B，SHA256 `3499bd0bba2c901dea8d8a0b61b84a8b03fe25af845c9bc18a97c992c4155995`，已实测直链能下满）
+- IPA 不进仓库，走 Google Drive 直链：`limi-1.0.14.ipa`（41,994,013 B，SHA256 `429ec9f093977ef0cb1926cb3431e36976ccfb23857294c960ae69e3d41e7ea2`，已实测直链能下满）
 - 注：GitHub Release 附件上传走不通（uploads.github.com 400），所以先用 Drive；以后换了更稳的直链再改 `downloadURL`。
 
 ## 更新
