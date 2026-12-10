@@ -27,10 +27,23 @@
       "iconURL": "",
       "tintColor": "",
       "size": 103856
+    },
+    {
+      "name": "kunqp",
+      "type": 2,
+      "version": "1.0.4",
+      "versionDate": "2026-12-10T13:32:00+08:00",
+      "versionDescription": "抖音气泡插件：100 款动态气泡，录屏实拍 29、静态加动效 40、原创 28，四指长按出选择页，点一款立即换，本机视觉替换。dylib 文件，需注入抖音使用。",
+      "lock": "0",
+      "downloadURL": "https://kun-5201.github.io/kun-appstore/kunqp-1.0.4.dylib",
+      "isLanZouCloud": "0",
+      "iconURL": "https://kun-5201.github.io/kun-appstore/kunqp-icon.png",
+      "tintColor": "",
+      "size": 17967440
     }
   ],
   "identifier": "kun-appstore",
-  "message": "kun 的软件合集，先放 limi 和 kunzt。未签名 IPA/dylib，用全能签自签安装。",
+  "message": "kun 的软件合集，先放 limi、kunzt 和 kunqp。未签名 IPA/dylib，用全能签自签安装。",
   "name": "kun 软件源",
   "payURL": "",
   "sourceURL": "https://kun-5201.github.io/kun-appstore/appstore.json",
