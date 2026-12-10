@@ -1,37 +1,37 @@
 {
- "apps": [
-  {
-   "downloadURL": "https://drive.google.com/uc?export=download&id=1xlfUAii3pdN9Ba-wPQ9WKF0rS5WcagYB",
-   "iconURL": "https://kun-5201.github.io/kun-appstore/limi-icon-dark.png",
-   "isLanZouCloud": "0",
-   "lock": "0",
-   "name": "limi",
-   "size": 42173819,
-   "tintColor": "",
-   "type": 1,
-   "version": "1.0.17",
-   "versionDate": "2026-12-10T07:14:31+08:00",
-   "versionDescription": "删掉“我的”页“哲风壁纸 4K”一节；修首页电影/电视剧/Netflix 与搜索无数据（没配源时回落默认路）。需 iOS 16.2+，未签名，用全能签自签安装。"
-  },
-  {
-   "name": "kunzt",
-   "type": 2,
-   "version": "1.0.7",
-   "versionDate": "2026-12-09T09:58:00+08:00",
-   "versionDescription": "抖音字体插件：三指长按任意处弹出字体列表，导入/切换/恢复默认，左滑删除。文案自动展开已删。dylib 文件，需注入抖音使用。",
-   "lock": "0",
-   "downloadURL": "https://kun-5201.github.io/kun-appstore/kunzt-1.0.7.dylib",
-   "isLanZouCloud": "0",
-   "iconURL": "",
-   "tintColor": "",
-   "size": 103856
-  }
- ],
- "identifier": "kun-appstore",
- "message": "kun 的软件合集，先放 limi 和 kunzt。未签名 IPA/dylib，用全能签自签安装。",
- "name": "kun 软件源",
- "payURL": "",
- "sourceURL": "https://kun-5201.github.io/kun-appstore/appstore.json",
- "sourceicon": "https://kun-5201.github.io/kun-appstore/source-icon-girl.png",
- "unlockURL": ""
+  "apps": [
+    {
+      "downloadURL": "https://drive.google.com/uc?export=download&id=1tjFeApfBsxH4F69j0D5dC-uEOeuxvcfx",
+      "iconURL": "https://kun-5201.github.io/kun-appstore/limi-icon-dark.png",
+      "isLanZouCloud": "0",
+      "lock": "0",
+      "name": "limi",
+      "size": 42185655,
+      "tintColor": "",
+      "type": 1,
+      "version": "1.0.18",
+      "versionDate": "2026-12-10T08:05:07+08:00",
+      "versionDescription": "修影视播不了：解析探活误判（4K-3 的 m3u8 被标成图片也认、中文地址先编码再探）；电影只显示一个“播放”按钮、不显示选集网格；直连播放写本机历史，历史页点影视回影视详情续播。需 iOS 16.2+，未签名，用全能签自签安装。"
+    },
+    {
+      "name": "kunzt",
+      "type": 2,
+      "version": "1.0.7",
+      "versionDate": "2026-12-09T09:58:00+08:00",
+      "versionDescription": "抖音字体插件：三指长按任意处弹出字体列表，导入/切换/恢复默认，左滑删除。文案自动展开已删。dylib 文件，需注入抖音使用。",
+      "lock": "0",
+      "downloadURL": "https://kun-5201.github.io/kun-appstore/kunzt-1.0.7.dylib",
+      "isLanZouCloud": "0",
+      "iconURL": "",
+      "tintColor": "",
+      "size": 103856
+    }
+  ],
+  "identifier": "kun-appstore",
+  "message": "kun 的软件合集，先放 limi 和 kunzt。未签名 IPA/dylib，用全能签自签安装。",
+  "name": "kun 软件源",
+  "payURL": "",
+  "sourceURL": "https://kun-5201.github.io/kun-appstore/appstore.json",
+  "sourceicon": "https://kun-5201.github.io/kun-appstore/source-icon-girl.png",
+  "unlockURL": ""
 }
