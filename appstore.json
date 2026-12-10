@@ -1,17 +1,19 @@
 {
   "apps": [
     {
-      "downloadURL": "https://drive.google.com/uc?export=download&id=1tjFeApfBsxH4F69j0D5dC-uEOeuxvcfx",
+      "downloadURL": "https://drive.google.com/uc?export=download&id=1lkwGRzlrrBS0wJig6UJzCO0kcP54t2pZ",
       "iconURL": "https://kun-5201.github.io/kun-appstore/limi-icon-dark.png",
       "isLanZouCloud": "0",
       "lock": "0",
       "name": "limi",
-      "size": 42185655,
+      "size": 42186637,
       "tintColor": "",
       "type": 1,
-      "version": "1.0.18",
-      "versionDate": "2026-12-10T08:05:07+08:00",
-      "versionDescription": "修影视播不了：解析探活误判（4K-3 的 m3u8 被标成图片也认、中文地址先编码再探）；电影只显示一个“播放”按钮、不显示选集网格；直连播放写本机历史，历史页点影视回影视详情续播。需 iOS 16.2+，未签名，用全能签自签安装。"
+      "version": "1.0.19",
+      "versionDate": "2026-12-10T08:37:56+08:00",
+      "versionDescription": "修《王国》播不了：探活全灭不再判死，回落第一条直链让VLC试（CDN按IP拦，本机探活失败不等于手机上播不了）；真播不了才显示“没有可播的线路”。需 iOS 16.2+，未签名，用全能签自签安装。",
+      "date": "2026-12-10T08:37:56+08:00",
+      "description": "修《王国》播不了：探活全灭不再判死，回落第一条直链让VLC试（CDN按IP拦，本机探活失败不等于手机上播不了）；真播不了才显示“没有可播的线路”。需 iOS 16.2+，未签名，用全能签自签安装。"
     },
     {
       "name": "kunzt",
