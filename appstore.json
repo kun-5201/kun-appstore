@@ -1,19 +1,19 @@
 {
   "apps": [
     {
-      "downloadURL": "https://drive.google.com/uc?export=download&id=1lkwGRzlrrBS0wJig6UJzCO0kcP54t2pZ",
+      "downloadURL": "https://drive.google.com/uc?export=download&id=1uZK051WsCyKwDwBilDvAmEIdWvDTYS-H",
       "iconURL": "https://kun-5201.github.io/kun-appstore/limi-icon-dark.png",
       "isLanZouCloud": "0",
       "lock": "0",
       "name": "limi",
-      "size": 42186637,
+      "size": 42202427,
       "tintColor": "",
       "type": 1,
-      "version": "1.0.19",
-      "versionDate": "2026-12-10T08:37:56+08:00",
-      "versionDescription": "修《王国》播不了：探活全灭不再判死，回落第一条直链让VLC试（CDN按IP拦，本机探活失败不等于手机上播不了）；真播不了才显示“没有可播的线路”。需 iOS 16.2+，未签名，用全能签自签安装。",
-      "date": "2026-12-10T08:37:56+08:00",
-      "description": "修《王国》播不了：探活全灭不再判死，回落第一条直链让VLC试（CDN按IP拦，本机探活失败不等于手机上播不了）；真播不了才显示“没有可播的线路”。需 iOS 16.2+，未签名，用全能签自签安装。"
+      "version": "1.0.20",
+      "versionDate": "2026-12-10T09:49:43+08:00",
+      "versionDescription": "内置 13 个 CMS 源（14 个地址）：如意默认首选，红牛、爱奇艺、极速、火狐、猫眼、速博、新浪、虎牙、U酷、无尽、非凡、光速、电影天堂做备选；“我的”页可切换、能删除、能恢复默认；播放页“更多 → 当前源”可确认当前这条走的是哪个源，历史里也记源。需 iOS 16.2+，未签名，用全能签自签安装。",
+      "date": "2026-12-10T09:49:43+08:00",
+      "description": "内置 13 个 CMS 源（14 个地址）：如意默认首选，红牛、爱奇艺、极速、火狐、猫眼、速博、新浪、虎牙、U酷、无尽、非凡、光速、电影天堂做备选；“我的”页可切换、能删除、能恢复默认；播放页“更多 → 当前源”可确认当前这条走的是哪个源，历史里也记源。需 iOS 16.2+，未签名，用全能签自签安装。"
     },
     {
       "name": "kunzt",
