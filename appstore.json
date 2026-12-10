@@ -6,14 +6,14 @@
    "isLanZouCloud": "0",
    "lock": "0",
    "name": "limi",
-   "size": 42295005,
+   "size": 42319105,
    "tintColor": "",
    "type": 1,
-   "version": "1.0.24",
-   "versionDate": "2026-12-10T22:29:00+08:00",
-   "versionDescription": "已接入 5 条源",
-   "date": "2026-12-10T22:29:00+08:00",
-   "description": "已接入 5 条源"
+   "version": "1.0.25",
+   "versionDate": "2026-12-11T04:12:00+08:00",
+   "versionDescription": "已接入 11 条源",
+   "date": "2026-12-11T04:12:00+08:00",
+   "description": "已接入 11 条源"
   },
   {
    "name": "kunzt",
