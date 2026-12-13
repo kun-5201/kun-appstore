@@ -88,7 +88,7 @@
     }
   ],
   "identifier": "kun-appstore",
-  "message": "kun 的软件合集，先放 limi、kunzt 和 kunqp。未签名 IPA/dylib，用全能签自签安装。",
+  "message": "夜里改的包，白天装的人。更新随缘，崩了别哭，我比你还 emo。未签名 IPA/dylib，用全能签自签安装。",
   "name": "kun 软件源",
   "payURL": "",
   "sourceURL": "https://kun-5201.github.io/kun-appstore/appstore.json",
