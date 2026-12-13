@@ -89,17 +89,17 @@
     {
       "name": "极客签",
       "type": 1,
-      "version": "1.0.0",
-      "versionDate": "2026-12-14T03:09:40+08:00",
-      "versionDescription": "极客签原生客户端：工作台/设备/应用签名/钱包/独立池/卡密/简易代销/贴牌配置（含 king9526 贴牌站点安装与查询）/工单/个人资料，功能与站内一致。",
+      "version": "1.0.1",
+      "versionDate": "2026-12-14T03:37:55+08:00",
+      "versionDescription": "v1.0.1：修复登录/注册按钮点不了（整条按钮可点），账号密码为空时点按会提示。",
       "lock": "0",
-      "downloadURL": "https://cdn.jsdelivr.net/gh/kun-5201/kun-appstore@main/jikeqian-1.0.0.ipa",
+      "downloadURL": "https://cdn.jsdelivr.net/gh/kun-5201/kun-appstore@main/jikeqian-1.0.1.ipa",
       "isLanZouCloud": "0",
       "iconURL": "https://kun-5201.github.io/kun-appstore/jikeqian-icon.png",
       "tintColor": "",
-      "size": 593078,
-      "date": "2026-12-14T03:09:40+08:00",
-      "description": "极客签原生客户端：工作台/设备/应用签名/钱包/独立池/卡密/简易代销/贴牌配置（含 king9526 贴牌站点安装与查询）/工单/个人资料，功能与站内一致。"
+      "size": 594429,
+      "date": "2026-12-14T03:37:55+08:00",
+      "description": "v1.0.1：修复登录/注册按钮点不了（整条按钮可点），账号密码为空时点按会提示。"
     }
   ],
   "identifier": "kun-appstore",
