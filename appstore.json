@@ -44,17 +44,17 @@
     {
       "name": "colder",
       "type": 1,
-      "version": "1.0.41",
-      "versionDate": "2026-12-14T04:14:17+08:00",
-      "versionDescription": "首页动态壁纸多源竞速（MoeWalls/MyLiveWallpapers/Looksets 快的先用慢的兜底）、控制器静态接 bizhi99、哲风最后兜底只用缓存不调原图",
+      "version": "1.0.42",
+      "versionDate": "2026-12-14T05:01:35+08:00",
+      "versionDescription": "壁纸改固定顺序Looksets主/MoeWalls与MyLiveWallpapers兜底不竞速、删bizhi99、哲风入口删接口最后兜底、分类动漫>人物>风景；播放器背景以壁纸为准保清晰；QQ逐字歌词与听歌上报修；Apple Music整首修；推荐下拉更新；定时关闭；AMLL歌词与设置优先级；音质显示实时档位",
       "lock": "0",
-      "downloadURL": "https://cdn.jsdelivr.net/gh/kun-5201/kun-appstore@main/colder-1.0.41.ipa",
+      "downloadURL": "https://cdn.jsdelivr.net/gh/kun-5201/kun-appstore@main/colder-1.0.42.ipa",
       "isLanZouCloud": "0",
       "iconURL": "",
       "tintColor": "",
-      "size": 5458899,
-      "date": "2026-12-14T04:14:17+08:00",
-      "description": "首页动态壁纸多源竞速（MoeWalls/MyLiveWallpapers/Looksets 快的先用慢的兜底）、控制器静态接 bizhi99、哲风最后兜底只用缓存不调原图"
+      "size": 5482614,
+      "date": "2026-12-14T05:01:35+08:00",
+      "description": "壁纸改固定顺序Looksets主/MoeWalls与MyLiveWallpapers兜底不竞速、删bizhi99、哲风入口删接口最后兜底、分类动漫>人物>风景；播放器背景以壁纸为准保清晰；QQ逐字歌词与听歌上报修；Apple Music整首修；推荐下拉更新；定时关闭；AMLL歌词与设置优先级；音质显示实时档位"
     },
     {
       "name": "TikTok",
