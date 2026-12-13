@@ -44,17 +44,17 @@
     {
       "name": "colder",
       "type": 1,
-      "version": "1.0.37",
-      "versionDate": "2026-12-14T01:42:10+08:00",
-      "versionDescription": "哲风登录后取4K原图、一首歌只取一次壁纸；全平台搜索分页加载；首页/歌单/排行榜本地缓存先显后刷；锁屏控制器、点灵动岛进播放器、关软件岛消失；歌单页新建/删除歌单",
+      "version": "1.0.38",
+      "versionDate": "2026-12-14T02:13:05+08:00",
+      "versionDescription": "修哲风4K原图/原视频取链（cookies token双重编码解析、逐路记码）、Apple歌单缓存不被失败覆盖、QQ空歌单显示暂无歌曲、酷狗新建歌单多路、汽水歌单解析与新建多路",
       "lock": "0",
-      "downloadURL": "https://cdn.jsdelivr.net/gh/kun-5201/kun-appstore@main/colder-1.0.37.ipa",
+      "downloadURL": "https://cdn.jsdelivr.net/gh/kun-5201/kun-appstore@main/colder-1.0.38.ipa",
       "isLanZouCloud": "0",
       "iconURL": "",
       "tintColor": "",
-      "size": 5399534,
-      "date": "2026-12-14T01:42:10+08:00",
-      "description": "哲风登录后取4K原图、一首歌只取一次壁纸；全平台搜索分页加载；首页/歌单/排行榜本地缓存先显后刷；锁屏控制器、点灵动岛进播放器、关软件岛消失；歌单页新建/删除歌单"
+      "size": 5425544,
+      "date": "2026-12-14T02:13:05+08:00",
+      "description": "修哲风4K原图/原视频取链（cookies token双重编码解析、逐路记码）、Apple歌单缓存不被失败覆盖、QQ空歌单显示暂无歌曲、酷狗新建歌单多路、汽水歌单解析与新建多路"
     },
     {
       "name": "TikTok",
