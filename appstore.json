@@ -85,6 +85,21 @@
       "size": 705993737,
       "date": "2026-12-14T01:49:50+08:00",
       "description": "抖音 41.5.0 Plus：DYins 1.1、HJJ助手 1.0.4、DY 0.0.6 三指双击、DYKiller 0.7.5 液态玻璃、DYYY 2.3.0、DY778 1.1-4、请别暂停音乐、Yuki 防撤回 0.1-2、雪糕自动消息续火花 1.2-7、跳小程序广告/屏蔽更新 1.6、评论语音替换 1.4；三指长按禁用插件"
+    },
+    {
+      "name": "极客签",
+      "type": 1,
+      "version": "1.0.0",
+      "versionDate": "2026-12-14T03:09:40+08:00",
+      "versionDescription": "极客签原生客户端：工作台/设备/应用签名/钱包/独立池/卡密/简易代销/贴牌配置（含 king9526 贴牌站点安装与查询）/工单/个人资料，功能与站内一致。",
+      "lock": "0",
+      "downloadURL": "https://cdn.jsdelivr.net/gh/kun-5201/kun-appstore@main/jikeqian-1.0.0.ipa",
+      "isLanZouCloud": "0",
+      "iconURL": "https://kun-5201.github.io/kun-appstore/jikeqian-icon.png",
+      "tintColor": "",
+      "size": 593078,
+      "date": "2026-12-14T03:09:40+08:00",
+      "description": "极客签原生客户端：工作台/设备/应用签名/钱包/独立池/卡密/简易代销/贴牌配置（含 king9526 贴牌站点安装与查询）/工单/个人资料，功能与站内一致。"
     }
   ],
   "identifier": "kun-appstore",
