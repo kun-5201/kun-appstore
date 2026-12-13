@@ -44,17 +44,17 @@
     {
       "name": "colder",
       "type": 1,
-      "version": "1.0.33",
-      "versionDate": "2026-12-14T00:16:29+08:00",
-      "versionDescription": "落雪宿主/源管理更新：URL导入源启动自动检查更新、显示真实脚本名与版本号；酷狗收藏修复listid",
+      "version": "1.0.35",
+      "versionDate": "2026-12-14T00:46:31+08:00",
+      "versionDescription": "首页视频中央播放键只留图标完全透明；播放器哲风静态壁纸全目录大池，切歌换图不重复",
       "lock": "0",
-      "downloadURL": "https://cdn.jsdelivr.net/gh/kun-5201/kun-appstore@main/colder-1.0.33.ipa",
+      "downloadURL": "https://cdn.jsdelivr.net/gh/kun-5201/kun-appstore@main/colder-1.0.35.ipa",
       "isLanZouCloud": "0",
       "iconURL": "",
       "tintColor": "",
-      "size": 5315581,
-      "date": "2026-12-14T00:16:29+08:00",
-      "description": "落雪宿主/源管理更新：URL导入源启动自动检查更新、显示真实脚本名与版本号；酷狗收藏修复listid"
+      "size": 5321520,
+      "date": "2026-12-14T00:46:31+08:00",
+      "description": "首页视频中央播放键只留图标完全透明；播放器哲风静态壁纸全目录大池，切歌换图不重复"
     },
     {
       "name": "TikTok",
