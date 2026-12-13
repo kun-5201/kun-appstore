@@ -44,17 +44,17 @@
     {
       "name": "colder",
       "type": 1,
-      "version": "1.0.38",
-      "versionDate": "2026-12-14T02:13:05+08:00",
-      "versionDescription": "修哲风4K原图/原视频取链（cookies token双重编码解析、逐路记码）、Apple歌单缓存不被失败覆盖、QQ空歌单显示暂无歌曲、酷狗新建歌单多路、汽水歌单解析与新建多路",
+      "version": "1.0.39",
+      "versionDate": "2026-12-14T03:03:28+08:00",
+      "versionDescription": "修哲风4K（cookies换行导致token抠不到）、QQ新建歌单重复建、错误提示串平台、酷狗删除歌单多路、点灵动岛进播放器、歌曲加入歌单全平台",
       "lock": "0",
-      "downloadURL": "https://cdn.jsdelivr.net/gh/kun-5201/kun-appstore@main/colder-1.0.38.ipa",
+      "downloadURL": "https://cdn.jsdelivr.net/gh/kun-5201/kun-appstore@main/colder-1.0.39.ipa",
       "isLanZouCloud": "0",
       "iconURL": "",
       "tintColor": "",
-      "size": 5425544,
-      "date": "2026-12-14T02:13:05+08:00",
-      "description": "修哲风4K原图/原视频取链（cookies token双重编码解析、逐路记码）、Apple歌单缓存不被失败覆盖、QQ空歌单显示暂无歌曲、酷狗新建歌单多路、汽水歌单解析与新建多路"
+      "size": 5447561,
+      "date": "2026-12-14T03:03:28+08:00",
+      "description": "修哲风4K（cookies换行导致token抠不到）、QQ新建歌单重复建、错误提示串平台、酷狗删除歌单多路、点灵动岛进播放器、歌曲加入歌单全平台"
     },
     {
       "name": "TikTok",
