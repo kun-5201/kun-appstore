@@ -44,17 +44,17 @@
     {
       "name": "colder",
       "type": 1,
-      "version": "1.0.44",
-      "versionDate": "2026-12-14T23:38:00+08:00",
-      "versionDescription": "按真机日志修：壁纸抽帧真超时与条目级熔断、Looksets主路线清晰帧落盘复用；跨平台逐字核心标题打分匹配并行取词、QQ QRC/酷狗KRC候选修复；播放卡顿恢复与缓存延后、切档保进度保暂停；定时岛清除、Apple整首超时回落；汽水/酷狗歌单无效重试与cancelled刷屏、封面证书失败熔断",
+      "version": "1.0.45",
+      "versionDate": "2026-12-15T02:06:18+08:00",
+      "versionDescription": "排行榜最前面加各平台私人漫游/推荐流卡片：网易私人漫游、QQ私人漫游、酷狗猜你喜欢、汽水算法推荐、波点为你推荐、Apple为你推荐，卡片式点开列表点歌播放，可换一批；汽水/波点也进排行榜（无官方榜单只有推荐卡）；需登录/无接口如实提示不编数据",
       "lock": "0",
-      "downloadURL": "https://cdn.jsdelivr.net/gh/kun-5201/kun-appstore@main/colder-1.0.44.ipa",
+      "downloadURL": "https://cdn.jsdelivr.net/gh/kun-5201/kun-appstore@main/colder-1.0.45.ipa",
       "isLanZouCloud": "0",
       "iconURL": "",
       "tintColor": "",
-      "size": 5572527,
-      "date": "2026-12-14T23:38:00+08:00",
-      "description": "按真机日志修：壁纸抽帧真超时与条目级熔断、Looksets主路线清晰帧落盘复用；跨平台逐字核心标题打分匹配并行取词、QQ QRC/酷狗KRC候选修复；播放卡顿恢复与缓存延后、切档保进度保暂停；定时岛清除、Apple整首超时回落；汽水/酷狗歌单无效重试与cancelled刷屏、封面证书失败熔断"
+      "size": 5583072,
+      "date": "2026-12-15T02:06:18+08:00",
+      "description": "排行榜最前面加各平台私人漫游/推荐流卡片：网易私人漫游、QQ私人漫游、酷狗猜你喜欢、汽水算法推荐、波点为你推荐、Apple为你推荐，卡片式点开列表点歌播放，可换一批；汽水/波点也进排行榜（无官方榜单只有推荐卡）；需登录/无接口如实提示不编数据"
     },
     {
       "name": "TikTok",
