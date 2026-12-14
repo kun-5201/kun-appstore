@@ -44,17 +44,17 @@
     {
       "name": "colder",
       "type": 1,
-      "version": "1.0.45",
-      "versionDate": "2026-12-15T02:06:18+08:00",
-      "versionDescription": "排行榜最前面加各平台私人漫游/推荐流卡片：网易私人漫游、QQ私人漫游、酷狗猜你喜欢、汽水算法推荐、波点为你推荐、Apple为你推荐，卡片式点开列表点歌播放，可换一批；汽水/波点也进排行榜（无官方榜单只有推荐卡）；需登录/无接口如实提示不编数据",
+      "version": "1.0.46",
+      "versionDate": "2026-12-15T02:22:47+08:00",
+      "versionDescription": "私人漫游改同尺寸方形卡：排行榜3列方形卡片网格里第一个就是私人漫游/推荐流卡（网易/QQ私人漫游、酷狗猜你喜欢、汽水算法推荐、波点/Apple为你推荐），不是大横幅；点卡进列表点歌播放可换一批",
       "lock": "0",
-      "downloadURL": "https://cdn.jsdelivr.net/gh/kun-5201/kun-appstore@main/colder-1.0.45.ipa",
+      "downloadURL": "https://cdn.jsdelivr.net/gh/kun-5201/kun-appstore@main/colder-1.0.46.ipa",
       "isLanZouCloud": "0",
       "iconURL": "",
       "tintColor": "",
-      "size": 5583072,
-      "date": "2026-12-15T02:06:18+08:00",
-      "description": "排行榜最前面加各平台私人漫游/推荐流卡片：网易私人漫游、QQ私人漫游、酷狗猜你喜欢、汽水算法推荐、波点为你推荐、Apple为你推荐，卡片式点开列表点歌播放，可换一批；汽水/波点也进排行榜（无官方榜单只有推荐卡）；需登录/无接口如实提示不编数据"
+      "size": 5584320,
+      "date": "2026-12-15T02:22:47+08:00",
+      "description": "私人漫游改同尺寸方形卡：排行榜3列方形卡片网格里第一个就是私人漫游/推荐流卡（网易/QQ私人漫游、酷狗猜你喜欢、汽水算法推荐、波点/Apple为你推荐），不是大横幅；点卡进列表点歌播放可换一批"
     },
     {
       "name": "TikTok",
