@@ -6,14 +6,14 @@
       "isLanZouCloud": "0",
       "lock": "0",
       "name": "deadman",
-      "size": 44235684,
+      "size": 44236058,
       "tintColor": "",
       "type": 1,
-      "version": "1.0.26",
-      "versionDate": "2026-12-15T01:26:45+08:00",
-      "versionDescription": "改名 deadman，修卡顿，加日志",
-      "date": "2026-12-15T01:26:45+08:00",
-      "description": "改名 deadman，修卡顿，加日志"
+      "version": "1.0.27",
+      "versionDate": "2026-12-15T18:19:20+08:00",
+      "versionDescription": "首页加韩剧目录",
+      "date": "2026-12-15T18:19:20+08:00",
+      "description": "已接入 11 条源"
     },
     {
       "name": "kunzt",
