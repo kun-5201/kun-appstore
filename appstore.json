@@ -44,17 +44,17 @@
     {
       "name": "colder",
       "type": 1,
-      "version": "1.0.48",
-      "versionDate": "2026-12-15T03:21:42+08:00",
-      "versionDescription": "证书包名版（点灵动岛进软件，签名时不要改 Bundle ID，换包名须重新登录）。私人漫游改点击就播放：排行榜第一个私人漫游卡片点击直接拉推荐流开始播放，不进列表页、不显示歌曲清单，全部平台都是（网易/QQ/酷狗/汽水/波点/Apple）；播放中队列剩余≤3首自动拉新一批续上，去重不重复、不断流",
+      "version": "1.0.49",
+      "versionDate": "2026-12-15T10:22:17+08:00",
+      "versionDescription": "证书包名版（点灵动岛进软件，签名时不要改 Bundle ID，换包名须重新登录）。排行榜私人漫游卡片删副标题：「根据你的口味漫游」等副标题全部平台都不显示，只留卡片名",
       "lock": "0",
-      "downloadURL": "https://cdn.jsdelivr.net/gh/kun-5201/kun-appstore@main/colder-1.0.48.ipa",
+      "downloadURL": "https://cdn.jsdelivr.net/gh/kun-5201/kun-appstore@main/colder-1.0.49.ipa",
       "isLanZouCloud": "0",
       "iconURL": "",
       "tintColor": "",
-      "size": 5608831,
-      "date": "2026-12-15T03:21:42+08:00",
-      "description": "证书包名版（点灵动岛进软件，签名时不要改 Bundle ID，换包名须重新登录）。私人漫游改点击就播放：排行榜第一个私人漫游卡片点击直接拉推荐流开始播放，不进列表页、不显示歌曲清单，全部平台都是（网易/QQ/酷狗/汽水/波点/Apple）；播放中队列剩余≤3首自动拉新一批续上，去重不重复、不断流"
+      "size": 5607614,
+      "date": "2026-12-15T10:22:17+08:00",
+      "description": "证书包名版（点灵动岛进软件，签名时不要改 Bundle ID，换包名须重新登录）。排行榜私人漫游卡片删副标题：「根据你的口味漫游」等副标题全部平台都不显示，只留卡片名"
     },
     {
       "name": "TikTok",
