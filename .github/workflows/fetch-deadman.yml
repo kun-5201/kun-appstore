@@ -1,0 +1,27 @@
+name: fetch-deadman-ipa
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download deadman IPA from Drive and commit
+        run: |
+          set -e
+          curl -L --fail --retry 3 -o deadman-1.0.30.ipa "https://drive.usercontent.google.com/download?id=1uZK051WsCyKwDwBilDvAmEIdWvDTYS-H&export=download&confirm=t"
+          ls -la deadman-1.0.30.ipa
+          test "$(stat -c%s deadman-1.0.30.ipa)" = "44339735"
+          echo "ecb25e7cf015f9caedafda6874b8bce1b55461013ef997eb0f6ab4181ec96584  deadman-1.0.30.ipa" | sha256sum -c -
+          git config user.name "kun"
+          git config user.email "kun@users.noreply.github.com"
+          git rm -f --ignore-unmatch 'deadman-1.0.26.ipa' || true
+          git add deadman-1.0.30.ipa
+          if git diff --cached --quiet; then
+            echo "no change"
+          else
+            git commit -m "deadman 1.0.30 IPA 入仓（国内直链加速）"
+            git push
+          fi
