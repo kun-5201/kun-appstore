@@ -1,18 +1,18 @@
 {
  "apps": [
   {
-   "downloadURL": "https://cnb.cool/kun-appstore/kun-appstore/-/releases/download/deadman-v1.0.31/deadman-1.0.31.ipa",
+   "downloadURL": "https://cnb.cool/kun-appstore/kun-appstore/-/releases/download/deadman-v1.0.32/deadman-1.0.32.ipa",
    "iconURL": "https://kun-5201.github.io/kun-appstore/deadman-icon.png",
    "isLanZouCloud": "0",
    "lock": "0",
    "name": "deadman",
-   "size": 44333303,
+   "size": 44362692,
    "tintColor": "",
    "type": 1,
-   "version": "1.0.31",
-   "versionDate": "2026-12-17T00:49:20+08:00",
-   "versionDescription": "修电影/电视剧/韩剧/综艺点播黑屏转圈：梯子并行竞速起播、死线按进度自动换线；首页新增综艺目录",
-   "date": "2026-12-17T00:49:20+08:00",
+   "version": "1.0.32",
+   "versionDate": "2026-12-17T07:44:33+08:00",
+   "versionDescription": "详情页元信息区显示资源大小（起播前默认线路估算、起播后当前资源，拿不到显示—）；修简介带 <p> 标签直接显示",
+   "date": "2026-12-17T07:44:33+08:00",
    "description": "已接入 11 条源"
   },
   {
