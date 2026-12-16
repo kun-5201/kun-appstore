@@ -1,0 +1,34 @@
+name: fetch-big-ipas
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download TikTok and Douyin IPAs from Drive
+        run: |
+          set -e
+          curl -L --fail --retry 3 -o tiktok-48.1.0.ipa "https://drive.usercontent.google.com/download?id=1VYl51Q3Jk2HzRIgy5xu46xuoIWqdSQkV&export=download&confirm=t"
+          curl -L --fail --retry 3 -o douyin-41.5.0.ipa "https://drive.usercontent.google.com/download?id=1ncrVRJSnBWh_VrbiALG3aIX6AIADlgKc&export=download&confirm=t"
+          ls -la tiktok-48.1.0.ipa douyin-41.5.0.ipa
+          test "$(stat -c%s tiktok-48.1.0.ipa)" = "565853259"
+          test "$(stat -c%s douyin-41.5.0.ipa)" = "705993737"
+          head -c 2 tiktok-48.1.0.ipa | grep -q "PK"
+          head -c 2 douyin-41.5.0.ipa | grep -q "PK"
+          sha256sum tiktok-48.1.0.ipa douyin-41.5.0.ipa
+      - name: Publish as release assets
+        run: |
+          set -e
+          if gh release view big-ipas >/dev/null 2>&1; then
+            gh release upload big-ipas tiktok-48.1.0.ipa douyin-41.5.0.ipa --clobber
+          else
+            gh release create big-ipas tiktok-48.1.0.ipa douyin-41.5.0.ipa \
+              --title "大包直链（TikTok / 抖音）" \
+              --notes "kun 软件源大 IPA 托管，国内镜像加速下载用。TikTok 48.1.0 / 抖音 41.5.0。"
+          fi
+          gh release view big-ipas --json assets --jq '.assets[] | "\(.name) \(.size) \(.url)"'
