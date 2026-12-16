@@ -44,17 +44,17 @@
     {
       "name": "colder",
       "type": 1,
-      "version": "1.0.50",
-      "versionDate": "2026-12-15T15:18:03+08:00",
-      "versionDescription": "证书包名版（点灵动岛进软件，签名时不要改 Bundle ID，换包名须重新登录）。播放器歌词改截图样式：平时居中两行，当前行逐字高亮大字、下一行灰白小字；点歌词展开多行版，居中多行、当前行逐字高亮、上下行灰白渐隐，编曲/制作人等 credits 在歌词流里，再点收回",
+      "version": "1.0.51",
+      "versionDate": "2026-12-16T20:11:25+08:00",
+      "versionDescription": "证书包名版（点灵动岛进软件，签名时不要改 Bundle ID，换包名须重新登录）。修听歌时长同步：实际收听秒数全量入待同步队列，失败保留10分钟退避重试不丢，播放中每60秒分段结算，账号页显示累计已同步+待同步真实秒数；QQ上报全构造双comm试完不再500003熔断，酷狗上报补key签名删熔断",
       "lock": "0",
-      "downloadURL": "https://cdn.jsdelivr.net/gh/kun-5201/kun-appstore@main/colder-1.0.50.ipa",
+      "downloadURL": "https://cdn.jsdelivr.net/gh/kun-5201/kun-appstore@main/colder-1.0.51.ipa",
       "isLanZouCloud": "0",
       "iconURL": "",
       "tintColor": "",
-      "size": 5610912,
-      "date": "2026-12-15T15:18:03+08:00",
-      "description": "证书包名版（点灵动岛进软件，签名时不要改 Bundle ID，换包名须重新登录）。播放器歌词改截图样式：平时居中两行，当前行逐字高亮大字、下一行灰白小字；点歌词展开多行版，居中多行、当前行逐字高亮、上下行灰白渐隐，编曲/制作人等 credits 在歌词流里，再点收回"
+      "size": 5616964,
+      "date": "2026-12-16T20:11:25+08:00",
+      "description": "证书包名版（点灵动岛进软件，签名时不要改 Bundle ID，换包名须重新登录）。修听歌时长同步：实际收听秒数全量入待同步队列，失败保留10分钟退避重试不丢，播放中每60秒分段结算，账号页显示累计已同步+待同步真实秒数；QQ上报全构造双comm试完不再500003熔断，酷狗上报补key签名删熔断"
     },
     {
       "name": "TikTok",
