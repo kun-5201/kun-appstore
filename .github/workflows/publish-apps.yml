@@ -1,0 +1,30 @@
+name: publish-apps
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: verify sizes
+        run: |
+          check() { actual=$(stat -c%s "$1"); if [ "$actual" != "$2" ]; then echo "size mismatch $1: $actual != $2"; exit 1; fi; echo "ok $1 $actual"; }
+          check deadman-1.0.30.ipa 44339735
+          check kunzt-1.0.7.dylib 103856
+          check kunqp-1.0.5.dylib 17967520
+          check colder-1.0.54.ipa 5644645
+          check jikeqian-1.0.1.ipa 594429
+      - name: upload release assets
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release upload apps \
+            deadman-1.0.30.ipa \
+            kunzt-1.0.7.dylib \
+            kunqp-1.0.5.dylib \
+            colder-1.0.54.ipa \
+            jikeqian-1.0.1.ipa \
+            --clobber
+          gh release view apps --json assets --jq '.assets[] | "\(.name) \(.size)"'
