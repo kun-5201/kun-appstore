@@ -1,7 +1,7 @@
 {
   "apps": [
     {
-      "downloadURL": "https://gh-proxy.com/https://github.com/kun-5201/kun-appstore/releases/download/apps/deadman-1.0.30.ipa",
+      "downloadURL": "http://124.221.11.85/deadman-1.0.30.ipa",
       "iconURL": "https://kun-5201.github.io/kun-appstore/deadman-icon.png",
       "isLanZouCloud": "0",
       "lock": "0",
