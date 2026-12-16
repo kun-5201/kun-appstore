@@ -44,17 +44,17 @@
     {
       "name": "colder",
       "type": 1,
-      "version": "1.0.52",
-      "versionDate": "2026-12-16T21:40:14+08:00",
-      "versionDescription": "证书包名版（签名时不要改 Bundle ID，换包名须重新登录）。落雪源本地导入：源管理页「从文件导入 .js」选本地脚本导入（UTF-8/GB18030），同名再次导入自动原地更新、每行「更新」选新文件替换并保留启用状态，列表显示名称/版本/作者/覆盖平台/本地或URL来源，本地源可删除、重启保留；URL源启动自动检查更新不变",
+      "version": "1.0.53",
+      "versionDate": "2026-12-16T21:59:58+08:00",
+      "versionDescription": "证书包名版（签名时不要改 Bundle ID，换包名须重新登录）。修落雪源本地导入失败：UTF-16/BOM 编码脚本正确解码、异步注册等待延长到15秒并自动重试一次、iCloud文件协调读取完整内容，失败提示带文件长度、日志记诊断；本地导入与URL导入同一校验路径",
       "lock": "0",
-      "downloadURL": "https://cdn.jsdelivr.net/gh/kun-5201/kun-appstore@main/colder-1.0.52.ipa",
+      "downloadURL": "https://cdn.jsdelivr.net/gh/kun-5201/kun-appstore@main/colder-1.0.53.ipa",
       "isLanZouCloud": "0",
       "iconURL": "",
       "tintColor": "",
-      "size": 5635424,
-      "date": "2026-12-16T21:40:14+08:00",
-      "description": "证书包名版（签名时不要改 Bundle ID，换包名须重新登录）。落雪源本地导入：源管理页「从文件导入 .js」选本地脚本导入（UTF-8/GB18030），同名再次导入自动原地更新、每行「更新」选新文件替换并保留启用状态，列表显示名称/版本/作者/覆盖平台/本地或URL来源，本地源可删除、重启保留；URL源启动自动检查更新不变"
+      "size": 5639234,
+      "date": "2026-12-16T21:59:58+08:00",
+      "description": "证书包名版（签名时不要改 Bundle ID，换包名须重新登录）。修落雪源本地导入失败：UTF-16/BOM 编码脚本正确解码、异步注册等待延长到15秒并自动重试一次、iCloud文件协调读取完整内容，失败提示带文件长度、日志记诊断；本地导入与URL导入同一校验路径"
     },
     {
       "name": "TikTok",
