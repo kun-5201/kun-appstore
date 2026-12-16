@@ -6,13 +6,13 @@
       "isLanZouCloud": "0",
       "lock": "0",
       "name": "deadman",
-      "size": 44248045,
+      "size": 44334419,
       "tintColor": "",
       "type": 1,
-      "version": "1.0.28",
-      "versionDate": "2026-12-16T07:19:13+08:00",
-      "versionDescription": "韩剧加一条线路兜底",
-      "date": "2026-12-16T07:19:13+08:00",
+      "version": "1.0.29",
+      "versionDate": "2026-12-16T17:26:38+08:00",
+      "versionDescription": "新增三条线路兜底",
+      "date": "2026-12-16T17:26:38+08:00",
       "description": "已接入 11 条源"
     },
     {
