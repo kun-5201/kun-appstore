@@ -1,17 +1,17 @@
 {
   "apps": [
     {
-      "downloadURL": "https://cnb.cool/kun-appstore/kun-appstore/-/releases/download/deadman-v1.0.32/deadman-1.0.32.ipa",
+      "downloadURL": "https://cnb.cool/kun-appstore/kun-appstore/-/releases/download/deadman-v1.0.33/deadman-1.0.33.ipa",
       "iconURL": "https://kun-5201.github.io/kun-appstore/deadman-icon.png",
       "isLanZouCloud": "0",
       "lock": "0",
       "name": "deadman",
-      "size": 44362692,
+      "size": 44379334,
       "tintColor": "",
       "type": 1,
-      "version": "1.0.32",
-      "versionDate": "2026-12-17T07:44:33+08:00",
-      "versionDescription": "详情页元信息区显示资源大小（起播前默认线路估算、起播后当前资源，拿不到显示—）；修简介带 <p> 标签直接显示",
+      "version": "1.0.33",
+      "versionDate": "2026-12-18",
+      "versionDescription": "修复 4K 路线：洛雪改 QQ 先试、B站封顶，同名多条逐条看；慢线 4K 迟到自动升档进画质面板",
       "date": "2026-12-17T07:44:33+08:00",
       "description": "已接入 11 条源"
     },
