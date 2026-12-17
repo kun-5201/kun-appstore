@@ -45,16 +45,16 @@
       "name": "colder",
       "type": 1,
       "version": "1.0.55",
-      "versionDate": "2026-12-16T22:54:14+08:00",
-      "versionDescription": "证书包名版（签名时不要改 Bundle ID，换包名须重新登录）。内置 pdone 全部17个免费落雪源作默认列表：XingHai、XingLan、FeiChangDao、QingLiang、SuYin、YuNingXi、Fish、HelloWorld、HYW、JieXiang、ChangQing、HuanYin、QDY、Huibq、JuheApi、Grass、Flower；按最后更新时间最新优先排序，取链先试最新活着的；URL现拉导入、启动自动更新，可禁用/删除，删后重启不复活、不重复添加；源上限20改40",
+      "versionDate": "2026-12-17T13:55:00+08:00",
+      "versionDescription": "证书包名版（签名时不要改 Bundle ID，换包名须重新登录）。修复首页顶部壁纸卡片只剩渐变：海报路径清洗真显示垫底、横幅改播小预览片秒起、精选壁纸池走CNB加速、滑页防抖与封面降采样治卡顿。内置 pdone 全部17个免费落雪源最新优先，可禁用/删除删后不复活。",
       "lock": "0",
       "downloadURL": "https://cnb.cool/kun-appstore/kun-appstore/-/releases/download/colder-v1.0.55/colder-1.0.55-b64.ipa",
       "isLanZouCloud": "0",
       "iconURL": "",
       "tintColor": "",
       "size": 5664888,
-      "date": "2026-12-16T22:54:14+08:00",
-      "description": "证书包名版（签名时不要改 Bundle ID，换包名须重新登录）。内置 pdone 全部17个免费落雪源作默认列表：XingHai、XingLan、FeiChangDao、QingLiang、SuYin、YuNingXi、Fish、HelloWorld、HYW、JieXiang、ChangQing、HuanYin、QDY、Huibq、JuheApi、Grass、Flower；按最后更新时间最新优先排序，取链先试最新活着的；URL现拉导入、启动自动更新，可禁用/删除，删后重启不复活、不重复添加；源上限20改40"
+      "date": "2026-12-17T13:55:00+08:00",
+      "description": "证书包名版（签名时不要改 Bundle ID，换包名须重新登录）。修复首页顶部壁纸卡片只剩渐变：海报路径清洗真显示垫底、横幅改播小预览片秒起、精选壁纸池走CNB加速、滑页防抖与封面降采样治卡顿。内置 pdone 全部17个免费落雪源最新优先，可禁用/删除删后不复活。"
     },
     {
       "name": "TikTok",
