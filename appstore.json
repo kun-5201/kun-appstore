@@ -1,18 +1,18 @@
 {
   "apps": [
     {
-      "downloadURL": "https://cnb.cool/kun-appstore/kun-appstore/-/releases/download/deadman-v1.0.37/deadman-1.0.37.ipa",
+      "downloadURL": "https://cnb.cool/kun-appstore/kun-appstore/-/releases/download/deadman-v1.0.38/deadman-1.0.38.ipa",
       "iconURL": "https://kun-5201.github.io/kun-appstore/deadman-icon.png",
       "isLanZouCloud": "0",
       "lock": "0",
       "name": "deadman",
-      "size": 44394477,
+      "size": 44432219,
       "tintColor": "",
       "type": 1,
-      "version": "1.0.37",
-      "versionDate": "2026-12-19T01:17:42+08:00",
-      "versionDescription": "搜索结果去重：同名只显示一个，保留画质最高的那条（能升真4K的路优先），同名不同年份保留",
-      "date": "2026-12-19T01:17:42+08:00",
+      "version": "1.0.38",
+      "versionDate": "2026-12-19T08:16:18+08:00",
+      "versionDescription": "修复4K不显示：迟到4K自动升档、橘子路进画质梯子、动漫4K并行升档，竖屏加画质入口",
+      "date": "2026-12-19T08:16:18+08:00",
       "description": "已接入 11 条源"
     },
     {
