@@ -1,19 +1,19 @@
 {
   "apps": [
     {
-      "date": "2026-12-19T08:16:18+08:00",
+      "date": "2026-12-20T02:13:11+08:00",
       "description": "已接入 11 条源",
-      "downloadURL": "https://cnb.cool/kun-appstore/kun-appstore/-/releases/download/deadman-v1.0.38/deadman-1.0.38.ipa",
+      "downloadURL": "https://cnb.cool/kun-appstore/kun-appstore/-/releases/download/deadman-v1.0.39/deadman-1.0.39.ipa",
       "iconURL": "https://kun-5201.github.io/kun-appstore/deadman-icon.png",
       "isLanZouCloud": "0",
       "lock": "0",
       "name": "deadman",
-      "size": 44432219,
+      "size": 44459335,
       "tintColor": "",
       "type": 1,
-      "version": "1.0.38",
-      "versionDate": "2026-12-19T08:16:18+08:00",
-      "versionDescription": "修复4K不显示：迟到4K自动升档、橘子路进画质梯子、动漫4K并行升档，竖屏加画质入口"
+      "version": "1.0.39",
+      "versionDate": "2026-12-20T02:13:11+08:00",
+      "versionDescription": "选线面板逐条列路线可手动选：每条标画质档和资源大小，解析中/不可用如实标；动漫和影视都能选，选线失败回落原线"
     },
     {
       "downloadURL": "https://cnb.cool/kun-appstore/kun-appstore/-/releases/download/kunzt-v1.0.7/kunzt-1.0.7.dylib",
