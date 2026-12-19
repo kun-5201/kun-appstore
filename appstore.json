@@ -44,16 +44,16 @@
     {
       "name": "colder",
       "type": 1,
-      "version": "1.0.63",
-      "versionDate": "2026-12-19T09:20:49+08:00",
-      "versionDescription": "证书包名版（签名时不要改 Bundle ID，换包名须重新登录）。v1.0.63：快速切歌时旧歌取链取消不再连环刷失败、当前歌兜底不被旧任务抢；歌词取消不再误报超时；壁纸抽帧失败快速换图、坏图自动删掉重取；日志链接打码。",
+      "version": "1.0.64",
+      "versionDate": "2026-12-19T10:17:20+08:00",
+      "versionDescription": "证书包名版（签名时不要改 Bundle ID，换包名须重新登录）。v1.0.64：修壁纸还是那几张——竖屏池3340张洗牌袋逐张不重复轮换（人物优先3:2:1交织、重启保留进度），顶部卡片全池洗牌序号续走，开幕全池轮换不再只转12条，旧60张清单缓存强制失效。",
       "lock": "0",
-      "downloadURL": "https://cnb.cool/kun-appstore/kun-appstore/-/releases/download/colder-v1.0.63/colder-1.0.63-b72.ipa",
+      "downloadURL": "https://cnb.cool/kun-appstore/kun-appstore/-/releases/download/colder-v1.0.64/colder-1.0.64-b73.ipa",
       "isLanZouCloud": "0",
       "iconURL": "",
       "tintColor": "",
-      "size": 5812540,
-      "date": "2026-12-19T07:54:46+08:00",
+      "size": 5810351,
+      "date": "2026-12-19T10:17:20+08:00",
       "description": "证书包名版（签名时不要改 Bundle ID，换包名须重新登录）。修只能试听：网易无会员试听链识别后自动走云盘/落雪兜底整首，QQ试听片段拦截，播放器时长兜底判定试听自动换整首；修壁纸显示不出来：本地缓存竖屏壁纸图加载修复。"
     },
     {
