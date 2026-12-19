@@ -44,17 +44,17 @@
   {
    "name": "colder",
    "type": 1,
-   "version": "1.0.65",
-   "versionDate": "2026-12-19T15:24:28+08:00",
-   "versionDescription": "证书包名版（签名时不要改 Bundle ID，换包名须重新登录）。v1.0.65：新增酷狗概念版全功能+扫码登录（与酷狗并列、账号隔离）；排行榜卡封面用第一名专辑图；汽水就地补网页登录自动重试；酷狗删歌单签名族修复、取链补album参数；Apple写接口401自动刷新授权；LX源更新镜像退避、播放Cannot Open换源重试。",
+   "version": "1.0.66",
+   "versionDate": "2026-12-19T17:30:56+08:00",
+   "versionDescription": "证书包名版（签名时不要改 Bundle ID，换包名须重新登录）。v1.0.66：酷狗概念版撤独立平台，只保留「我的」扫码登录+听歌领取会员（今日进度、达标领取、到期刷新，真实播放累计上报）；推荐/搜索/排行榜/漫游/歌单/云盘/喜欢/评论不再有概念版。",
    "lock": "0",
-   "downloadURL": "https://cnb.cool/kun-appstore/kun-appstore/-/releases/download/colder-v1.0.65/colder-1.0.65-b74.ipa",
+   "downloadURL": "https://cnb.cool/kun-appstore/kun-appstore/-/releases/download/colder-v1.0.66/colder-1.0.66-b75.ipa",
    "isLanZouCloud": "0",
    "iconURL": "",
    "tintColor": "",
-   "size": 5899189,
-   "date": "2026-12-19T15:24:28+08:00",
-   "description": "证书包名版（签名时不要改 Bundle ID，换包名须重新登录）。修只能试听：网易无会员试听链识别后自动走云盘/落雪兜底整首，QQ试听片段拦截，播放器时长兜底判定试听自动换整首；修壁纸显示不出来：本地缓存竖屏壁纸图加载修复。"
+   "size": 5932981,
+   "date": "2026-12-19T17:30:56+08:00",
+   "description": "证书包名版（签名时不要改 Bundle ID，换包名须重新登录）。v1.0.66：酷狗概念版撤独立平台，只保留「我的」扫码登录+听歌领取会员（今日进度、达标领取、到期刷新，真实播放累计上报）；推荐/搜索/排行榜/漫游/歌单/云盘/喜欢/评论不再有概念版。"
   },
   {
    "name": "TikTok",
