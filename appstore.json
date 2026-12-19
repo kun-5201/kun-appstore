@@ -46,7 +46,7 @@
       "type": 1,
       "version": "1.0.63",
       "versionDate": "2026-12-19T09:20:49+08:00",
-      "versionDescription": "v1.0.63：快速切歌时旧歌取链取消不再连环刷失败、当前歌兜底不被旧任务抢；歌词取消不再误报超时；壁纸抽帧失败快速换图、坏图自动删掉重取；日志链接打码。",
+      "versionDescription": "证书包名版（签名时不要改 Bundle ID，换包名须重新登录）。v1.0.63：快速切歌时旧歌取链取消不再连环刷失败、当前歌兜底不被旧任务抢；歌词取消不再误报超时；壁纸抽帧失败快速换图、坏图自动删掉重取；日志链接打码。",
       "lock": "0",
       "downloadURL": "https://cnb.cool/kun-appstore/kun-appstore/-/releases/download/colder-v1.0.63/colder-1.0.63-b72.ipa",
       "isLanZouCloud": "0",
