@@ -42,19 +42,19 @@
       "versionDescription": "抖音气泡插件：100 款动态气泡，录屏实拍 29、静态加动效 40、原创 28，四指长按出选择页，点一款立即换，本机视觉替换。v1.0.5 修白字没泡底的 bug：皮贴不上时字不改色，解码失败退回默认泡。dylib 文件，需注入抖音使用。"
     },
     {
-      "date": "2026-12-19T23:56:06+08:00",
-      "description": "证书包名版（签名时不要改 Bundle ID，换包名须重新登录）。v1.0.72：修汽水网页登录补全走不通——全域cookie捕获、隐藏建汽水会话双路轮换、自动领取区直达补全入口、补全后自动重试领取、ticket兜底请求，日志记补全每一步。",
-      "downloadURL": "https://cnb.cool/kun-appstore/kun-appstore/-/releases/download/colder-v1.0.72/colder-1.0.72-b81.ipa",
+      "date": "2026-12-20T00:33:08+08:00",
+      "description": "证书包名版（签名时不要改 Bundle ID，换包名须重新登录）。v1.0.73：修汽水补全仍失败——领取/广告改安卓形态请求（pc参数回403空包已实测）、pc/me验资料1000006不再挡落盘、失败日志记官方回包码。",
+      "downloadURL": "https://cnb.cool/kun-appstore/kun-appstore/-/releases/download/colder-v1.0.73/colder-1.0.73-b82.ipa",
       "iconURL": "",
       "isLanZouCloud": "0",
       "lock": "0",
       "name": "colder",
-      "size": 6032838,
+      "size": 6039408,
       "tintColor": "",
       "type": 1,
-      "version": "1.0.72",
-      "versionDate": "2026-12-19T23:56:06+08:00",
-      "versionDescription": "证书包名版（签名时不要改 Bundle ID，换包名须重新登录）。v1.0.72：修汽水网页登录补全走不通——全域cookie捕获、隐藏建汽水会话双路轮换、自动领取区直达补全入口、补全后自动重试领取、ticket兜底请求，日志记补全每一步。"
+      "version": "1.0.73",
+      "versionDate": "2026-12-20T00:33:08+08:00",
+      "versionDescription": "证书包名版（签名时不要改 Bundle ID，换包名须重新登录）。v1.0.73：修汽水补全仍失败——领取/广告改安卓形态请求（pc参数回403空包已实测）、pc/me验资料1000006不再挡落盘、失败日志记官方回包码。"
     },
     {
       "date": "2026-12-14T00:24:00+08:00",
