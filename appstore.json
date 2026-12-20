@@ -42,19 +42,19 @@
       "versionDescription": "抖音气泡插件：100 款动态气泡，录屏实拍 29、静态加动效 40、原创 28，四指长按出选择页，点一款立即换，本机视觉替换。v1.0.5 修白字没泡底的 bug：皮贴不上时字不改色，解码失败退回默认泡。dylib 文件，需注入抖音使用。"
     },
     {
-      "date": "2026-12-20T13:02:20+08:00",
-      "description": "证书包名版（签名时不要改 Bundle ID）。v1.0.78：听歌足迹单曲TOP3/唱片墙点击播放（整列作队列），音乐人点击播放其本周期歌曲。",
-      "downloadURL": "https://cnb.cool/kun-appstore/kun-appstore/-/releases/download/colder-v1.0.78/colder-1.0.78-b87.ipa",
+      "date": "2026-12-20T13:17:56+08:00",
+      "description": "证书包名版（签名时不要改 Bundle ID）。v1.0.79：排行榜卡片删副标题只留榜名；汽水榜单改匿名取数修1000006。",
+      "downloadURL": "https://cnb.cool/kun-appstore/kun-appstore/-/releases/download/colder-v1.0.79/colder-1.0.79-b88.ipa",
       "iconURL": "",
       "isLanZouCloud": "0",
       "lock": "0",
       "name": "colder",
-      "size": 6072028,
+      "size": 6106268,
       "tintColor": "",
       "type": 1,
-      "version": "1.0.78",
-      "versionDate": "2026-12-20T13:02:20+08:00",
-      "versionDescription": "证书包名版（签名时不要改 Bundle ID）。v1.0.78：听歌足迹单曲TOP3/唱片墙点击播放（整列作队列），音乐人点击播放其本周期歌曲。"
+      "version": "1.0.79",
+      "versionDate": "2026-12-20T13:17:56+08:00",
+      "versionDescription": "证书包名版（签名时不要改 Bundle ID）。v1.0.79：排行榜卡片删副标题只留榜名；汽水榜单改匿名取数修1000006。"
     },
     {
       "date": "2026-12-14T00:24:00+08:00",
