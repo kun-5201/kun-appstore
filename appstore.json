@@ -42,19 +42,19 @@
       "versionDescription": "抖音气泡插件：100 款动态气泡，录屏实拍 29、静态加动效 40、原创 28，四指长按出选择页，点一款立即换，本机视觉替换。v1.0.5 修白字没泡底的 bug：皮贴不上时字不改色，解码失败退回默认泡。dylib 文件，需注入抖音使用。"
     },
     {
-      "date": "2026-12-20T00:33:08+08:00",
-      "description": "证书包名版（签名时不要改 Bundle ID，换包名须重新登录）。v1.0.73：修汽水补全仍失败——领取/广告改安卓形态请求（pc参数回403空包已实测）、pc/me验资料1000006不再挡落盘、失败日志记官方回包码。",
-      "downloadURL": "https://cnb.cool/kun-appstore/kun-appstore/-/releases/download/colder-v1.0.73/colder-1.0.73-b82.ipa",
+      "date": "2026-12-20T08:27:27+08:00",
+      "description": "证书包名版（签名时不要改 Bundle ID，换包名须重新登录）。v1.0.74：动态视频壁纸全删改静态图（首页顶部/开幕/播放页/舞台背景全用CNB竖屏静态池，人物优先洗牌不重复）；我的页只留我的下载/日志/关于，版本号在关于行右侧；删汽水/波点领取广告入口，搜索历史去重清碎片。自动领取保留后台自动。",
+      "downloadURL": "https://cnb.cool/kun-appstore/kun-appstore/-/releases/download/colder-v1.0.74/colder-1.0.74-b83.ipa",
       "iconURL": "",
       "isLanZouCloud": "0",
       "lock": "0",
       "name": "colder",
-      "size": 6039408,
+      "size": 5663111,
       "tintColor": "",
       "type": 1,
-      "version": "1.0.73",
-      "versionDate": "2026-12-20T00:33:08+08:00",
-      "versionDescription": "证书包名版（签名时不要改 Bundle ID，换包名须重新登录）。v1.0.73：修汽水补全仍失败——领取/广告改安卓形态请求（pc参数回403空包已实测）、pc/me验资料1000006不再挡落盘、失败日志记官方回包码。"
+      "version": "1.0.74",
+      "versionDate": "2026-12-20T08:27:27+08:00",
+      "versionDescription": "证书包名版（签名时不要改 Bundle ID，换包名须重新登录）。v1.0.74：动态视频壁纸全删改静态图（首页顶部/开幕/播放页/舞台背景全用CNB竖屏静态池，人物优先洗牌不重复）；我的页只留我的下载/日志/关于，版本号在关于行右侧；删汽水/波点领取广告入口，搜索历史去重清碎片。自动领取保留后台自动。"
     },
     {
       "date": "2026-12-14T00:24:00+08:00",
