@@ -42,19 +42,19 @@
       "versionDescription": "抖音气泡插件：100 款动态气泡，录屏实拍 29、静态加动效 40、原创 28，四指长按出选择页，点一款立即换，本机视觉替换。v1.0.5 修白字没泡底的 bug：皮贴不上时字不改色，解码失败退回默认泡。dylib 文件，需注入抖音使用。"
     },
     {
-      "date": "2026-12-20T12:32:09+08:00",
-      "description": "证书包名版（签名时不要改 Bundle ID）。v1.0.77：修QQ音乐平台等级不显示（换音响力等级接口）；听歌足迹网易官方每日柱状/夜猫子称号/曲风年代语言占比解析。",
-      "downloadURL": "https://cnb.cool/kun-appstore/kun-appstore/-/releases/download/colder-v1.0.77/colder-1.0.77-b86.ipa",
+      "date": "2026-12-20T13:02:20+08:00",
+      "description": "证书包名版（签名时不要改 Bundle ID）。v1.0.78：听歌足迹单曲TOP3/唱片墙点击播放（整列作队列），音乐人点击播放其本周期歌曲。",
+      "downloadURL": "https://cnb.cool/kun-appstore/kun-appstore/-/releases/download/colder-v1.0.78/colder-1.0.78-b87.ipa",
       "iconURL": "",
       "isLanZouCloud": "0",
       "lock": "0",
       "name": "colder",
-      "size": 6061351,
+      "size": 6072028,
       "tintColor": "",
       "type": 1,
-      "version": "1.0.77",
-      "versionDate": "2026-12-20T12:32:09+08:00",
-      "versionDescription": "证书包名版（签名时不要改 Bundle ID）。v1.0.77：修QQ音乐平台等级不显示（换音响力等级接口）；听歌足迹网易官方每日柱状/夜猫子称号/曲风年代语言占比解析。"
+      "version": "1.0.78",
+      "versionDate": "2026-12-20T13:02:20+08:00",
+      "versionDescription": "证书包名版（签名时不要改 Bundle ID）。v1.0.78：听歌足迹单曲TOP3/唱片墙点击播放（整列作队列），音乐人点击播放其本周期歌曲。"
     },
     {
       "date": "2026-12-14T00:24:00+08:00",
