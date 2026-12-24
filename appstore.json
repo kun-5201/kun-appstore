@@ -42,19 +42,19 @@
       "versionDescription": "抖音气泡插件：100 款动态气泡，录屏实拍 29、静态加动效 40、原创 28，四指长按出选择页，点一款立即换，本机视觉替换。v1.0.5 修白字没泡底的 bug：皮贴不上时字不改色，解码失败退回默认泡。dylib 文件，需注入抖音使用。"
     },
     {
-      "date": "2026-12-24T23:22:02+08:00",
-      "description": "证书包名版（签名时不要改 Bundle ID）。v1.0.88：DJ 短信登录按官方抓包把手机号和验证码 Base64 编码，并校验 11 位手机号，修登录非法参数。只更新 iOS。",
-      "downloadURL": "https://cnb.cool/kun-appstore/kun-appstore/-/releases/download/colder-v1.0.88/colder-1.0.88-b97.ipa",
+      "date": "2026-12-25T00:21:13+08:00",
+      "description": "证书包名版（签名时不要改 Bundle ID）。DJ歌单接入（我的歌单+推荐歌单）、设置二级目录整合、平台开关（关掉的平台首页/发现/排行榜/歌单不显示，搜索不动）、DJ封面一天缓存更新一次、DJ头像昵称同步、DJ搜索兜底扫全分类。",
+      "downloadURL": "https://cnb.cool/kun-appstore/kun-appstore/-/releases/download/colder-v1.0.89/colder-1.0.89-b98.ipa",
       "iconURL": "",
       "isLanZouCloud": "0",
       "lock": "0",
       "name": "colder",
-      "size": 6206175,
+      "size": 6225268,
       "tintColor": "",
       "type": 1,
-      "version": "1.0.88",
-      "versionDate": "2026-12-24T23:22:02+08:00",
-      "versionDescription": "证书包名版（签名时不要改 Bundle ID）。v1.0.88：DJ 短信登录按官方抓包把手机号和验证码 Base64 编码，并校验 11 位手机号，修登录非法参数。只更新 iOS。"
+      "version": "1.0.89",
+      "versionDate": "2026-12-25T00:21:13+08:00",
+      "versionDescription": "证书包名版（签名时不要改 Bundle ID）。DJ歌单接入（我的歌单+推荐歌单）、设置二级目录整合、平台开关（关掉的平台首页/发现/排行榜/歌单不显示，搜索不动）、DJ封面一天缓存更新一次、DJ头像昵称同步、DJ搜索兜底扫全分类。"
     },
     {
       "date": "2026-12-14T00:24:00+08:00",
