@@ -42,19 +42,19 @@
       "versionDescription": "抖音气泡插件：100 款动态气泡，录屏实拍 29、静态加动效 40、原创 28，四指长按出选择页，点一款立即换，本机视觉替换。v1.0.5 修白字没泡底的 bug：皮贴不上时字不改色，解码失败退回默认泡。dylib 文件，需注入抖音使用。"
     },
     {
-      "date": "2026-12-24T21:58:47+08:00",
-      "description": "证书包名版（签名时不要改 Bundle ID）。v1.0.85：修进度条拖动不实时显示（拖动时滑块/时间/歌词实时跟随，松手 seek，seek 容差重试不再被拉回）；修 DJ 短信登录参数不正确（补齐官方5字段）；DJ 排行榜加系统推荐卡。安卓不更新。",
-      "downloadURL": "https://cnb.cool/kun-appstore/kun-appstore/-/releases/download/colder-v1.0.85/colder-1.0.85-b94.ipa",
+      "date": "2026-12-24T22:14:13+08:00",
+      "description": "证书包名版（签名时不要改 Bundle ID）。v1.0.86：修进度条拖动不实时显示（拖动时滑块/时间/歌词实时跟随，松手 seek）；修 DJ 短信登录参数不正确（补齐官方5字段）；DJ 排行榜加系统推荐卡，分类无图标用第一首歌封面补图，全平台排行榜卡不再白卡。安卓不更新。",
+      "downloadURL": "https://cnb.cool/kun-appstore/kun-appstore/-/releases/download/colder-v1.0.86/colder-1.0.86-b95.ipa",
       "iconURL": "",
       "isLanZouCloud": "0",
       "lock": "0",
       "name": "colder",
-      "size": 6264476,
+      "size": 6267446,
       "tintColor": "",
       "type": 1,
-      "version": "1.0.85",
-      "versionDate": "2026-12-24T21:58:47+08:00",
-      "versionDescription": "证书包名版（签名时不要改 Bundle ID）。v1.0.85：修进度条拖动不实时显示（拖动时滑块/时间/歌词实时跟随，松手 seek，seek 容差重试不再被拉回）；修 DJ 短信登录参数不正确（补齐官方5字段）；DJ 排行榜加系统推荐卡。安卓不更新。"
+      "version": "1.0.86",
+      "versionDate": "2026-12-24T22:14:13+08:00",
+      "versionDescription": "证书包名版（签名时不要改 Bundle ID）。v1.0.86：修进度条拖动不实时显示（拖动时滑块/时间/歌词实时跟随，松手 seek）；修 DJ 短信登录参数不正确（补齐官方5字段）；DJ 排行榜加系统推荐卡，分类无图标用第一首歌封面补图，全平台排行榜卡不再白卡。安卓不更新。"
     },
     {
       "date": "2026-12-14T00:24:00+08:00",
