@@ -1,19 +1,19 @@
 {
   "apps": [
     {
-      "date": "2026-12-22T13:30:00+08:00",
+      "date": "2026-12-25T01:11:23+08:00",
       "description": "已接入 11 条源",
-      "downloadURL": "https://cnb.cool/kun-appstore/kun-appstore/-/releases/download/deadman-v1.0.42/deadman-1.0.42.ipa",
+      "downloadURL": "https://cnb.cool/kun-appstore/kun-appstore/-/releases/download/deadman-v1.0.43/deadman-1.0.43.ipa",
       "iconURL": "https://kun-5201.github.io/kun-appstore/deadman-icon.png",
       "isLanZouCloud": "0",
       "lock": "0",
       "name": "deadman",
-      "size": 20251369,
+      "size": 20242123,
       "tintColor": "",
       "type": 1,
-      "version": "1.0.42",
-      "versionDate": "2026-12-22T13:30:00+08:00",
-      "versionDescription": "修4K播不了：ZJ4K常量更新、死流不抢竞速、4K起播判死放宽、失败先试另一条4K"
+      "version": "1.0.43",
+      "versionDate": "2026-12-25T01:11:23+08:00",
+      "versionDescription": "手动选线、取消自动升档、VLC缓冲调优、大小计算懒加载"
     },
     {
       "downloadURL": "https://cnb.cool/kun-appstore/kun-appstore/-/releases/download/kunzt-v1.0.7/kunzt-1.0.7.dylib",
