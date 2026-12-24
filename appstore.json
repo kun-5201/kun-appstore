@@ -42,19 +42,19 @@
       "versionDescription": "抖音气泡插件：100 款动态气泡，录屏实拍 29、静态加动效 40、原创 28，四指长按出选择页，点一款立即换，本机视觉替换。v1.0.5 修白字没泡底的 bug：皮贴不上时字不改色，解码失败退回默认泡。dylib 文件，需注入抖音使用。"
     },
     {
-      "date": "2026-12-22T13:09:52+08:00",
-      "description": "证书包名版（签名时不要改 Bundle ID）。v1.0.82：修下载模组不显示歌词（宿主ctx对齐Folia全形、挂载失败自动重试、状态数值清洗、行级歌词补逐字）；iMessage舞台：顶部返回/控制条/设置/四格保留，底部输入框占位「歌词」逐字显示当前句、整句完发送成气泡，横竖屏适配；「已发送」显示名改iMessage。",
-      "downloadURL": "https://cnb.cool/kun-appstore/kun-appstore/-/releases/download/colder-v1.0.82/colder-1.0.82-b91.ipa",
+      "date": "2026-12-24T18:23:00+08:00",
+      "description": "证书包名版（签名时不要改 Bundle ID）。v1.0.83：接入 DJ串烧集，排行榜加 DJ串烧 37 分类卡片（单曲专区/AI翻唱/最新/经典老歌/两广DJ/重低音/车载串烧/蹦迪等，只显榜名，点进列表播放）；手机号验证码登录；搜索 DJ。安卓 v1.2.1 同步。",
+      "downloadURL": "https://cnb.cool/kun-appstore/kun-appstore/-/releases/download/colder-v1.0.83/colder-1.0.83.ipa",
       "iconURL": "",
       "isLanZouCloud": "0",
       "lock": "0",
       "name": "colder",
-      "size": 6189331,
+      "size": 6227798,
       "tintColor": "",
       "type": 1,
-      "version": "1.0.82",
-      "versionDate": "2026-12-22T13:09:52+08:00",
-      "versionDescription": "证书包名版（签名时不要改 Bundle ID）。v1.0.82：修下载模组不显示歌词（宿主ctx对齐Folia全形、挂载失败自动重试、状态数值清洗、行级歌词补逐字）；iMessage舞台：顶部返回/控制条/设置/四格保留，底部输入框占位「歌词」逐字显示当前句、整句完发送成气泡，横竖屏适配；「已发送」显示名改iMessage。"
+      "version": "1.0.83",
+      "versionDate": "2026-12-24T18:23:00+08:00",
+      "versionDescription": "证书包名版（签名时不要改 Bundle ID）。v1.0.83：接入 DJ串烧集，排行榜加 DJ串烧 37 分类卡片（单曲专区/AI翻唱/最新/经典老歌/两广DJ/重低音/车载串烧/蹦迪等，只显榜名，点进列表播放）；手机号验证码登录；搜索 DJ。安卓 v1.2.1 同步。"
     },
     {
       "date": "2026-12-14T00:24:00+08:00",
