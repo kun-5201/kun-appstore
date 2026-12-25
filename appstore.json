@@ -1,34 +1,19 @@
 {
   "apps": [
     {
-      "date": "2026-12-25T01:11:23+08:00",
-      "description": "已接入 11 条源",
-      "downloadURL": "https://cnb.cool/kun-appstore/kun-appstore/-/releases/download/deadman-v1.0.43/deadman-1.0.43.ipa",
-      "iconURL": "https://kun-5201.github.io/kun-appstore/deadman-icon.png",
-      "isLanZouCloud": "0",
-      "lock": "0",
-      "name": "deadman",
-      "size": 20242123,
-      "tintColor": "",
-      "type": 1,
-      "version": "1.0.43",
-      "versionDate": "2026-12-25T01:11:23+08:00",
-      "versionDescription": "手动选线、取消自动升档、VLC缓冲调优、大小计算懒加载"
-    },
-    {
-      "date": "2026-12-25T01:52:00+08:00",
-      "description": "动漫/电影/电视剧/韩剧/综艺/直播，手动选路线",
-      "downloadURL": "https://cnb.cool/kun-appstore/kun-appstore/-/releases/download/sihai-v1.0.0/sihai-1.0.0.ipa",
+      "date": "2026-12-25T13:58:29+08:00",
+      "description": "已接入 17 条源",
+      "downloadURL": "https://cnb.cool/kun-appstore/kun-appstore/-/releases/download/sihai-v1.0.44/sihai-1.0.44.ipa",
       "iconURL": "https://kun-5201.github.io/kun-appstore/sihai-icon.png",
       "isLanZouCloud": "0",
       "lock": "0",
       "name": "四海",
-      "size": 15466660,
+      "size": 44479838,
       "tintColor": "",
       "type": 1,
-      "version": "1.0.0",
-      "versionDate": "2026-12-25T01:52:00+08:00",
-      "versionDescription": "首版：AVPlayer+MPVKit 混合播放（4K hev1/伪装分片/DASH 走 mpv 硬解），手动选路线无自动升档，夸克保留源+直播内置"
+      "version": "1.0.44",
+      "versionDate": "2026-12-25T13:58:29+08:00",
+      "versionDescription": "deadman改名四海；源内置17条CMS+直播；修播放卡死/切集串线/登录登出/搜索分页/历史；删看看鸭金鹰、停橘子4K-3、修ZJ4K入口；手动选路线"
     },
     {
       "downloadURL": "https://cnb.cool/kun-appstore/kun-appstore/-/releases/download/kunzt-v1.0.7/kunzt-1.0.7.dylib",
