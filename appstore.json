@@ -42,19 +42,19 @@
       "versionDescription": "抖音气泡插件：100 款动态气泡，录屏实拍 29、静态加动效 40、原创 28，四指长按出选择页，点一款立即换，本机视觉替换。v1.0.5 修白字没泡底的 bug：皮贴不上时字不改色，解码失败退回默认泡。dylib 文件，需注入抖音使用。"
     },
     {
-      "date": "2026-12-25T14:21:06+08:00",
-      "description": "证书包名版（签名时不要改 Bundle ID）。v1.0.91：修 DJ 我喜欢的歌曲歌单仍空——ListByLove 多候选 userId（歌单行 ownerId/凭证 uid）+匿名兜底，日志记行数/totalcount。只更新 iOS，安卓未动。",
-      "downloadURL": "https://cnb.cool/kun-appstore/kun-appstore/-/releases/download/colder-v1.0.91/colder-1.0.91-b100.ipa",
+      "date": "2026-12-25T20:25:27+08:00",
+      "description": "证书包名版（签名时不要改 Bundle ID）。v1.0.92：修 DJ 我喜欢的歌曲歌单空——真因是喜欢同步 body 字段错从未落库，改官方五字段 Flag=1/-1；打开我喜欢歌单时本地已喜欢的 DJ 歌自动补同步再重拉。只更新 iOS，安卓未动。",
+      "downloadURL": "https://cnb.cool/kun-appstore/kun-appstore/-/releases/download/colder-v1.0.92/colder-1.0.92-b101.ipa",
       "iconURL": "",
       "isLanZouCloud": "0",
       "lock": "0",
       "name": "colder",
-      "size": 6248526,
+      "size": 6249616,
       "tintColor": "",
       "type": 1,
-      "version": "1.0.91",
-      "versionDate": "2026-12-25T14:21:06+08:00",
-      "versionDescription": "证书包名版（签名时不要改 Bundle ID）。v1.0.91：修 DJ 我喜欢的歌曲歌单仍空——ListByLove 多候选 userId（歌单行 ownerId/凭证 uid）+匿名兜底，日志记行数/totalcount。只更新 iOS，安卓未动。"
+      "version": "1.0.92",
+      "versionDate": "2026-12-25T20:25:27+08:00",
+      "versionDescription": "证书包名版（签名时不要改 Bundle ID）。v1.0.92：修 DJ 我喜欢的歌曲歌单空——真因是喜欢同步 body 字段错从未落库，改官方五字段 Flag=1/-1；打开我喜欢歌单时本地已喜欢的 DJ 歌自动补同步再重拉。只更新 iOS，安卓未动。"
     },
     {
       "date": "2026-12-14T00:24:00+08:00",
