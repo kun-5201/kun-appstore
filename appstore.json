@@ -1,19 +1,19 @@
 {
  "apps": [
   {
-   "date": "2026-12-25T21:47:00+08:00",
+   "date": "2026-12-26T02:20:00+08:00",
    "description": "已接入 17 条源",
-   "downloadURL": "https://cnb.cool/kun-appstore/kun-appstore/-/releases/download/sihai-v1.0.45/sihai-1.0.45.ipa",
+   "downloadURL": "https://cnb.cool/kun-appstore/kun-appstore/-/releases/download/sihai-v1.0.46/sihai-1.0.46.ipa",
    "iconURL": "https://kun-5201.github.io/kun-appstore/sihai-icon.png",
    "isLanZouCloud": "0",
    "lock": "0",
    "name": "四海",
-   "size": 20282146,
+   "size": 20282096,
    "tintColor": "",
    "type": 1,
-   "version": "1.0.45",
-   "versionDate": "2026-12-25T21:47:00+08:00",
-   "versionDescription": "缓存进度三段条+缓冲百分比（估算）；修seek风暴卡死；切线回落保进度；起播判死加首帧；删内置轮播视频瘦身"
+   "version": "1.0.46",
+   "versionDate": "2026-12-26T02:20:00+08:00",
+   "versionDescription": "修缓冲99%卡住：已缓存够了自动踢醒续播，不再挂99%；停滞30秒判死回落换线保进度"
   },
   {
    "downloadURL": "https://cnb.cool/kun-appstore/kun-appstore/-/releases/download/kunzt-v1.0.7/kunzt-1.0.7.dylib",
