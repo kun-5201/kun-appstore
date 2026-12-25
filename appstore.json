@@ -1,19 +1,19 @@
 {
  "apps": [
   {
-   "date": "2026-12-25T13:58:29+08:00",
+   "date": "2026-12-25T21:47:00+08:00",
    "description": "已接入 17 条源",
-   "downloadURL": "https://cnb.cool/kun-appstore/kun-appstore/-/releases/download/sihai-v1.0.44/sihai-1.0.44.ipa",
+   "downloadURL": "https://cnb.cool/kun-appstore/kun-appstore/-/releases/download/sihai-v1.0.45/sihai-1.0.45.ipa",
    "iconURL": "https://kun-5201.github.io/kun-appstore/sihai-icon.png",
    "isLanZouCloud": "0",
    "lock": "0",
    "name": "四海",
-   "size": 44479838,
+   "size": 20282146,
    "tintColor": "",
    "type": 1,
-   "version": "1.0.44",
-   "versionDate": "2026-12-25T13:58:29+08:00",
-   "versionDescription": "deadman改名四海；源内置17条CMS+直播；修播放卡死/切集串线/登录登出/搜索分页/历史；删看看鸭金鹰、停橘子4K-3、修ZJ4K入口；手动选路线"
+   "version": "1.0.45",
+   "versionDate": "2026-12-25T21:47:00+08:00",
+   "versionDescription": "缓存进度三段条+缓冲百分比（估算）；修seek风暴卡死；切线回落保进度；起播判死加首帧；删内置轮播视频瘦身"
   },
   {
    "downloadURL": "https://cnb.cool/kun-appstore/kun-appstore/-/releases/download/kunzt-v1.0.7/kunzt-1.0.7.dylib",
