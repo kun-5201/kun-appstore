@@ -1,19 +1,19 @@
 {
  "apps": [
   {
-   "date": "2026-12-26T10:37:43+08:00",
+   "date": "2026-12-26T18:45:08+08:00",
    "description": "已接入 17 条源",
-   "downloadURL": "https://cnb.cool/kun-appstore/kun-appstore/-/releases/download/sihai-v1.0.47/sihai-1.0.47.ipa",
+   "downloadURL": "https://cnb.cool/kun-appstore/kun-appstore/-/releases/download/sihai-v1.0.48/sihai-1.0.48.ipa",
    "iconURL": "https://kun-5201.github.io/kun-appstore/sihai-icon.png",
    "isLanZouCloud": "0",
    "lock": "0",
    "name": "四海",
-   "size": 20282775,
+   "size": 20284277,
    "tintColor": "",
    "type": 1,
-   "version": "1.0.47",
-   "versionDate": "2026-12-26T10:37:43+08:00",
-   "versionDescription": "修缓冲提示挂着不消失：进度在推进就不显示缓冲提示；已缓存估算钳30秒、离谱不显示秒数"
+   "version": "1.0.48",
+   "versionDate": "2026-12-26T18:45:08+08:00",
+   "versionDescription": "夸克源全部接入：CMS新增暴风/极速/光速、删百度/U酷/速播，直播15条，选线面板全部源探查"
   },
   {
    "downloadURL": "https://cnb.cool/kun-appstore/kun-appstore/-/releases/download/kunzt-v1.0.7/kunzt-1.0.7.dylib",
