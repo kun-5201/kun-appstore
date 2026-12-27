@@ -1,19 +1,19 @@
 {
  "apps": [
   {
-   "date": "2026-12-27T12:49:51+08:00",
+   "date": "2026-12-27T13:21:48+08:00",
    "description": "已接入 17 条源",
-   "downloadURL": "https://cnb.cool/kun-appstore/kun-appstore/-/releases/download/sihai-v1.0.49/sihai-1.0.49.ipa",
+   "downloadURL": "https://cnb.cool/kun-appstore/kun-appstore/-/releases/download/sihai-v1.0.50/sihai-1.0.50.ipa",
    "iconURL": "https://kun-5201.github.io/kun-appstore/sihai-icon.png",
    "isLanZouCloud": "0",
    "lock": "0",
    "name": "四海",
-   "size": 20284265,
+   "size": 20316297,
    "tintColor": "",
    "type": 1,
-   "version": "1.0.49",
-   "versionDate": "2026-12-27T12:49:51+08:00",
-   "versionDescription": "缓冲提示彻底去秒数百分比，播放推进中不显示"
+   "version": "1.0.50",
+   "versionDate": "2026-12-27T13:21:48+08:00",
+   "versionDescription": "动漫选线新增多条4K（洛雪/多多ZJ4K/多多CO4K）与橘子NN蓝光1080P，手动选线"
   },
   {
    "downloadURL": "https://cnb.cool/kun-appstore/kun-appstore/-/releases/download/kunzt-v1.0.7/kunzt-1.0.7.dylib",
