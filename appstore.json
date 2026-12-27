@@ -44,15 +44,15 @@
     {
       "date": "2026-12-27T08:17:54+08:00",
       "description": "证书包名版（签名时不要改 Bundle ID）。v1.0.96：新增第八平台 DJ多多（排行榜分类/频道/排行卡、歌单我喜欢、搜索+热词、手机号验证码登录、LQ/NQ/HQ/SQ 四档独立音质、评论发表/点赞、喜欢同步、官方歌词）。只更新 iOS，安卓未动。",
-      "downloadURL": "https://cnb.cool/kun-appstore/kun-appstore/-/releases/download/colder-v1.0.97/colder-1.0.97-b106.ipa",
+      "downloadURL": "https://cnb.cool/kun-appstore/kun-appstore/-/releases/download/colder-v1.0.98/colder-1.0.98-b107.ipa",
       "iconURL": "",
       "isLanZouCloud": "0",
       "lock": "0",
       "name": "colder",
-      "size": 6324031,
+      "size": 6336847,
       "tintColor": "",
       "type": 1,
-      "version": "1.0.97",
+      "version": "1.0.98",
       "versionDate": "2026-12-27T08:17:54+08:00",
       "versionDescription": "证书包名版（签名时不要改 Bundle ID）。v1.0.96：新增第八平台 DJ多多（排行榜分类/频道/排行卡、歌单我喜欢、搜索+热词、手机号验证码登录、LQ/NQ/HQ/SQ 四档独立音质、评论发表/点赞、喜欢同步、官方歌词）。只更新 iOS，安卓未动。"
     },
