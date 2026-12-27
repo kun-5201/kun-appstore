@@ -42,19 +42,19 @@
    "versionDescription": "抖音气泡插件：100 款动态气泡，录屏实拍 29、静态加动效 40、原创 28，四指长按出选择页，点一款立即换，本机视觉替换。v1.0.5 修白字没泡底的 bug：皮贴不上时字不改色，解码失败退回默认泡。dylib 文件，需注入抖音使用。"
   },
   {
-   "date": "2026-12-27T13:05:32+08:00",
-   "description": "证书包名版（签名时不要改 Bundle ID）。v1.0.100：排行榜卡片封面每天只更新一次当天固定、不显示的补封面、私人漫游卡显示封面；删 QQ MV 榜；账号行圆形头像+昵称、全平台听歌同步卡；内置落雪源加六源合一共 18 个；日志/关于一级直接点开。只更新 iOS，安卓未动。",
-   "downloadURL": "https://cnb.cool/kun-appstore/kun-appstore/-/releases/download/colder-v1.0.100/colder-1.0.100-b109.ipa",
+   "date": "2026-12-27T13:26:25+08:00",
+   "description": "证书包名版（签名时不要改 Bundle ID）。v1.1.1：版本号更新为 1.1.1（build 110），关于行右侧显示 v1.1.1；功能与 v1.0.100 一致。只更新 iOS，安卓未动。",
+   "downloadURL": "https://cnb.cool/kun-appstore/kun-appstore/-/releases/download/colder-v1.1.1/colder-1.1.1-b110.ipa",
    "iconURL": "",
    "isLanZouCloud": "0",
    "lock": "0",
    "name": "colder",
-   "size": 6372488,
+   "size": 6372486,
    "tintColor": "",
    "type": 1,
-   "version": "1.0.100",
-   "versionDate": "2026-12-27T13:05:32+08:00",
-   "versionDescription": "证书包名版（签名时不要改 Bundle ID）。v1.0.100：排行榜卡片封面每天只更新一次当天固定、不显示的补封面、私人漫游卡显示封面；删 QQ MV 榜；账号行圆形头像+昵称、全平台听歌同步卡；内置落雪源加六源合一共 18 个；日志/关于一级直接点开。只更新 iOS，安卓未动。"
+   "version": "1.1.1",
+   "versionDate": "2026-12-27T13:26:25+08:00",
+   "versionDescription": "证书包名版（签名时不要改 Bundle ID）。v1.1.1：版本号更新为 1.1.1（build 110），关于行右侧显示 v1.1.1；功能与 v1.0.100 一致。只更新 iOS，安卓未动。"
   },
   {
    "date": "2026-12-14T00:24:00+08:00",
