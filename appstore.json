@@ -42,19 +42,19 @@
       "versionDescription": "抖音气泡插件：100 款动态气泡，录屏实拍 29、静态加动效 40、原创 28，四指长按出选择页，点一款立即换，本机视觉替换。v1.0.5 修白字没泡底的 bug：皮贴不上时字不改色，解码失败退回默认泡。dylib 文件，需注入抖音使用。"
     },
     {
-      "date": "2026-12-27T16:40:38+08:00",
-      "description": "证书包名版（签名时不要改 Bundle ID）。v1.1.3：落雪源在线更新（更新链接只存本机、检查更新版本对比、内置18源公开链接更新）；分享 js/zip 识别 colder 直达导入同名更新；转自定义源起播看门狗+歌词重试兜底+逐源日志；播放器上下滑切歌；关于页免责声明。只更新 iOS，安卓未动。",
-      "downloadURL": "https://cnb.cool/kun-appstore/kun-appstore/-/releases/download/colder-v1.1.3/colder-1.1.3-b112.ipa",
+      "date": "2026-12-27T17:38:48+08:00",
+      "description": "证书包名版（签名时不要改 Bundle ID）。v1.1.4：评论长按复制（复制评论/复制昵称和评论，正文可选中复制，全平台评论页通用）。",
+      "downloadURL": "https://cnb.cool/kun-appstore/kun-appstore/-/releases/download/colder-v1.1.4/colder-1.1.4-b113.ipa",
       "iconURL": "",
       "isLanZouCloud": "0",
       "lock": "0",
       "name": "colder",
-      "size": 6427088,
+      "size": 6429112,
       "tintColor": "",
       "type": 1,
-      "version": "1.1.3",
-      "versionDate": "2026-12-27T16:40:38+08:00",
-      "versionDescription": "证书包名版（签名时不要改 Bundle ID）。v1.1.3：落雪源在线更新（更新链接只存本机、检查更新版本对比、内置18源公开链接更新）；分享 js/zip 识别 colder 直达导入同名更新；转自定义源起播看门狗+歌词重试兜底+逐源日志；播放器上下滑切歌；关于页免责声明。只更新 iOS，安卓未动。"
+      "version": "1.1.4",
+      "versionDate": "2026-12-27T17:38:48+08:00",
+      "versionDescription": "证书包名版（签名时不要改 Bundle ID）。v1.1.4：评论长按复制（复制评论/复制昵称和评论，正文可选中复制，全平台评论页通用）。"
     },
     {
       "date": "2026-12-14T00:24:00+08:00",
