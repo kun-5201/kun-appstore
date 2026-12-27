@@ -42,19 +42,19 @@
       "versionDescription": "抖音气泡插件：100 款动态气泡，录屏实拍 29、静态加动效 40、原创 28，四指长按出选择页，点一款立即换，本机视觉替换。v1.0.5 修白字没泡底的 bug：皮贴不上时字不改色，解码失败退回默认泡。dylib 文件，需注入抖音使用。"
     },
     {
-      "date": "2026-12-27T08:17:54+08:00",
-      "description": "证书包名版（签名时不要改 Bundle ID）。v1.0.96：新增第八平台 DJ多多（排行榜分类/频道/排行卡、歌单我喜欢、搜索+热词、手机号验证码登录、LQ/NQ/HQ/SQ 四档独立音质、评论发表/点赞、喜欢同步、官方歌词）。只更新 iOS，安卓未动。",
-      "downloadURL": "https://cnb.cool/kun-appstore/kun-appstore/-/releases/download/colder-v1.0.98/colder-1.0.98-b107.ipa",
+      "date": "2026-12-27T10:49:00+08:00",
+      "description": "证书包名版（签名时不要改 Bundle ID）。v1.0.99：修点灵动岛进不了播放器（回前台有当前歌曲即进播放器、场景连接兜底、colder://player 深链）；修 DJ多多歌单列表宽封面遮标题首字（封面锁框裁切）。只更新 iOS，安卓未动。",
+      "downloadURL": "https://cnb.cool/kun-appstore/kun-appstore/-/releases/download/colder-v1.0.99/colder-1.0.99-b108.ipa",
       "iconURL": "",
       "isLanZouCloud": "0",
       "lock": "0",
       "name": "colder",
-      "size": 6336847,
+      "size": 6340833,
       "tintColor": "",
       "type": 1,
-      "version": "1.0.98",
-      "versionDate": "2026-12-27T08:17:54+08:00",
-      "versionDescription": "证书包名版（签名时不要改 Bundle ID）。v1.0.96：新增第八平台 DJ多多（排行榜分类/频道/排行卡、歌单我喜欢、搜索+热词、手机号验证码登录、LQ/NQ/HQ/SQ 四档独立音质、评论发表/点赞、喜欢同步、官方歌词）。只更新 iOS，安卓未动。"
+      "version": "1.0.99",
+      "versionDate": "2026-12-27T10:49:00+08:00",
+      "versionDescription": "证书包名版（签名时不要改 Bundle ID）。v1.0.99：修点灵动岛进不了播放器（回前台有当前歌曲即进播放器、场景连接兜底、colder://player 深链）；修 DJ多多歌单列表宽封面遮标题首字（封面锁框裁切）。只更新 iOS，安卓未动。"
     },
     {
       "date": "2026-12-14T00:24:00+08:00",
