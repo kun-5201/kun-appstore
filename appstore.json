@@ -42,19 +42,19 @@
       "versionDescription": "抖音气泡插件：100 款动态气泡，录屏实拍 29、静态加动效 40、原创 28，四指长按出选择页，点一款立即换，本机视觉替换。v1.0.5 修白字没泡底的 bug：皮贴不上时字不改色，解码失败退回默认泡。dylib 文件，需注入抖音使用。"
     },
     {
-      "date": "2026-12-28T18:22:48+08:00",
-      "description": "证书包名版（签名时不要改 Bundle ID）。v1.1.8：修复歌单详情长按歌曲没有删除——删除并入统一长按菜单（下一首播放/加入歌单/从歌单删除），全平台歌单详情长按确认后删除（网易/QQ/酷狗/汽水官方接口，DJ/DJ多多我喜欢可删，Apple/波点无接口如实提示）。",
-      "downloadURL": "https://cnb.cool/kun-appstore/kun-appstore/-/releases/download/colder-v1.1.8/colder-1.1.8-b117.ipa",
+      "date": "2026-12-28T19:28:50+08:00",
+      "description": "证书包名版（签名时不要改 Bundle ID）。v1.1.9：接入 Apple Music 动态封面——播放 Apple Music 歌曲取官方 editorialVideo 动态封面（竖屏背景竖版、横屏封面方版，循环静音播放，暂停同步），无动态封面或播放失败回落静态壁纸/封面。",
+      "downloadURL": "https://cnb.cool/kun-appstore/kun-appstore/-/releases/download/colder-v1.1.9/colder-1.1.9-b118.ipa",
       "iconURL": "",
       "isLanZouCloud": "0",
       "lock": "0",
       "name": "colder",
-      "size": 6465180,
+      "size": 6482708,
       "tintColor": "",
       "type": 1,
-      "version": "1.1.8",
-      "versionDate": "2026-12-28T18:22:48+08:00",
-      "versionDescription": "证书包名版（签名时不要改 Bundle ID）。v1.1.8：修复歌单详情长按歌曲没有删除——删除并入统一长按菜单（下一首播放/加入歌单/从歌单删除），全平台歌单详情长按确认后删除（网易/QQ/酷狗/汽水官方接口，DJ/DJ多多我喜欢可删，Apple/波点无接口如实提示）。"
+      "version": "1.1.9",
+      "versionDate": "2026-12-28T19:28:50+08:00",
+      "versionDescription": "证书包名版（签名时不要改 Bundle ID）。v1.1.9：接入 Apple Music 动态封面——播放 Apple Music 歌曲取官方 editorialVideo 动态封面（竖屏背景竖版、横屏封面方版，循环静音播放，暂停同步），无动态封面或播放失败回落静态壁纸/封面。"
     },
     {
       "date": "2026-12-14T00:24:00+08:00",
