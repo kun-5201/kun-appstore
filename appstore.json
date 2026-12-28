@@ -1,19 +1,19 @@
 {
  "apps": [
   {
-   "date": "2026-12-27T20:13:25+08:00",
+   "date": "2026-12-28T10:18:57+08:00",
    "description": "已接入 17 条源",
-   "downloadURL": "https://cnb.cool/kun-appstore/kun-appstore/-/releases/download/sihai-v1.0.52/sihai-1.0.52.ipa",
+   "downloadURL": "https://cnb.cool/kun-appstore/kun-appstore/-/releases/download/sihai-v1.0.53/sihai-1.0.53.ipa",
    "iconURL": "https://kun-5201.github.io/kun-appstore/sihai-icon.png",
    "isLanZouCloud": "0",
    "lock": "0",
    "name": "四海",
-   "size": 20323486,
+   "size": 20313926,
    "tintColor": "",
    "type": 1,
-   "version": "1.0.52",
-   "versionDate": "2026-12-27T20:13:25+08:00",
-   "versionDescription": "修复「播放卡住了」横幅常驻不消失（暂停/推进/15秒自动过期清除）；路线资源大小加速（并发8、分片抽样并行、清单跳HEAD、超时封顶、缓存命中）"
+   "version": "1.0.53",
+   "versionDate": "2026-12-28T10:18:57+08:00",
+   "versionDescription": "全部关掉自动换线：卡住或起播失败只提示，手动选线，绝不自动切换"
   },
   {
    "downloadURL": "https://cnb.cool/kun-appstore/kun-appstore/-/releases/download/kunzt-v1.0.7/kunzt-1.0.7.dylib",
