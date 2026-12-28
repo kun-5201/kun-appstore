@@ -42,19 +42,19 @@
    "versionDescription": "抖音气泡插件：100 款动态气泡，录屏实拍 29、静态加动效 40、原创 28，四指长按出选择页，点一款立即换，本机视觉替换。v1.0.5 修白字没泡底的 bug：皮贴不上时字不改色，解码失败退回默认泡。dylib 文件，需注入抖音使用。"
   },
   {
-   "date": "2026-12-27T18:20:38+08:00",
-   "description": "证书包名版（签名时不要改 Bundle ID）。v1.1.5：包名改回以前的证书包名，覆盖旧版只留一个图标；装好后删掉桌面另一个 colder。",
-   "downloadURL": "https://cnb.cool/kun-appstore/kun-appstore/-/releases/download/colder-v1.1.5/colder-1.1.5-b114.ipa",
+   "date": "2026-12-28T11:59:51+08:00",
+   "description": "证书包名版（签名时不要改 Bundle ID）。v1.1.6：QQ听歌时长上报接上官方 imusic_tj 流水通道，真实播放秒数上报；听歌同步卡 QQ 云端今日显示官方 todayLT（无累计接口如实标注）。",
+   "downloadURL": "https://cnb.cool/kun-appstore/kun-appstore/-/releases/download/colder-v1.1.6/colder-1.1.6-b115.ipa",
    "iconURL": "",
    "isLanZouCloud": "0",
    "lock": "0",
    "name": "colder",
-   "size": 6429156,
+   "size": 6443343,
    "tintColor": "",
    "type": 1,
-   "version": "1.1.5",
-   "versionDate": "2026-12-27T18:20:38+08:00",
-   "versionDescription": "证书包名版（签名时不要改 Bundle ID）。v1.1.5：包名改回以前的证书包名，覆盖旧版只留一个图标；装好后删掉桌面另一个 colder。"
+   "version": "1.1.6",
+   "versionDate": "2026-12-28T11:59:51+08:00",
+   "versionDescription": "证书包名版（签名时不要改 Bundle ID）。v1.1.6：QQ听歌时长上报接上官方 imusic_tj 流水通道，真实播放秒数上报；听歌同步卡 QQ 云端今日显示官方 todayLT（无累计接口如实标注）。"
   },
   {
    "date": "2026-12-14T00:24:00+08:00",
