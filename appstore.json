@@ -43,18 +43,18 @@
     },
     {
       "date": "2026-12-28T19:28:50+08:00",
-      "description": "证书包名版（签名时不要改 Bundle ID）。v1.1.9：接入 Apple Music 动态封面——播放 Apple Music 歌曲取官方 editorialVideo 动态封面（竖屏背景竖版、横屏封面方版，循环静音播放，暂停同步），无动态封面或播放失败回落静态壁纸/封面。",
-      "downloadURL": "https://cnb.cool/kun-appstore/kun-appstore/-/releases/download/colder-v1.1.9/colder-1.1.9-b118.ipa",
+      "description": "全平台动态封面：网易官方动态封面优先，其余平台按歌名歌手时长匹配 Apple Music 动态封面；App 内播放器动态背景/封面，iOS 26+ 锁屏真动态封面，取不到回落静态封面/壁纸。",
+      "downloadURL": "https://cnb.cool/kun-appstore/kun-appstore/-/releases/download/colder-v1.1.10/colder-1.1.10-b119.ipa",
       "iconURL": "",
       "isLanZouCloud": "0",
       "lock": "0",
       "name": "colder",
-      "size": 6482708,
+      "size": 6500710,
       "tintColor": "",
       "type": 1,
-      "version": "1.1.9",
-      "versionDate": "2026-12-28T19:28:50+08:00",
-      "versionDescription": "证书包名版（签名时不要改 Bundle ID）。v1.1.9：接入 Apple Music 动态封面——播放 Apple Music 歌曲取官方 editorialVideo 动态封面（竖屏背景竖版、横屏封面方版，循环静音播放，暂停同步），无动态封面或播放失败回落静态壁纸/封面。"
+      "version": "1.1.10",
+      "versionDate": "2026-12-28",
+      "versionDescription": "全平台动态封面：网易官方动态封面优先，其余平台按歌名歌手时长匹配 Apple Music 动态封面；App 内播放器动态背景/封面，iOS 26+ 锁屏真动态封面，取不到回落静态封面/壁纸。"
     },
     {
       "date": "2026-12-14T00:24:00+08:00",
