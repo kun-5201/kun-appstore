@@ -42,19 +42,19 @@
       "versionDescription": "抖音气泡插件：100 款动态气泡，录屏实拍 29、静态加动效 40、原创 28，四指长按出选择页，点一款立即换，本机视觉替换。v1.0.5 修白字没泡底的 bug：皮贴不上时字不改色，解码失败退回默认泡。dylib 文件，需注入抖音使用。"
     },
     {
-      "date": "2026-12-29T15:06:58+08:00",
-      "description": "修有动态封面的歌无法播放：重编码串行+合成管线1206宽、起播后3秒再编码、失败回落原文件直挂；播放被系统打断(-11819)退避原链自动恢复；Now Playing去重保全屏动态封面展开态。",
-      "downloadURL": "https://cnb.cool/kun-appstore/kun-appstore/-/releases/download/colder-v1.1.16/colder-1.1.16-b125.ipa",
+      "date": "2026-12-29T16:10:00+08:00",
+      "description": "锁屏全屏动态复刻Apple Music挂载：静态保持方形专辑图点展开全屏，动态原文件直挂不重编码不压缩，预览全分辨率。",
+      "downloadURL": "https://cnb.cool/kun-appstore/kun-appstore/-/releases/download/colder-v1.1.17/colder-1.1.17-b126.ipa",
       "iconURL": "",
       "isLanZouCloud": "0",
       "lock": "0",
       "name": "colder",
-      "size": 6546034,
+      "size": 6549180,
       "tintColor": "",
       "type": 1,
-      "version": "1.1.16",
-      "versionDate": "2026-12-29T07:06:58Z",
-      "versionDescription": "修有动态封面的歌无法播放：重编码串行+合成管线1206宽、起播后3秒再编码、失败回落原文件直挂；播放被系统打断(-11819)退避原链自动恢复；Now Playing去重保全屏动态封面展开态。"
+      "version": "1.1.17",
+      "versionDate": "2026-12-29",
+      "versionDescription": "锁屏全屏动态复刻Apple Music挂载：静态保持方形专辑图点展开全屏，动态原文件直挂不重编码不压缩，预览全分辨率。"
     },
     {
       "date": "2026-12-14T00:24:00+08:00",
