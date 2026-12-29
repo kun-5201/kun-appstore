@@ -42,8 +42,8 @@
       "versionDescription": "抖音气泡插件：100 款动态气泡，录屏实拍 29、静态加动效 40、原创 28，四指长按出选择页，点一款立即换，本机视觉替换。v1.0.5 修白字没泡底的 bug：皮贴不上时字不改色，解码失败退回默认泡。dylib 文件，需注入抖音使用。"
     },
     {
-      "date": "2026-12-29T13:43:15+08:00",
-      "description": "锁屏动态封面重做：1x1方版+3x4竖版都挂（缺版裁切派生），统一重编码H.264宽上限1080无音轨截30秒，QQ取1080档；handler请求记日志。",
+      "date": "2026-12-29T14:28:52+08:00",
+      "description": "锁屏动态清晰度提高：QQ取最大档、重编码宽上限1440码率提高、Apple取最高清变体；系统变体只有1:1与3:4，上下边为系统呈现。",
       "downloadURL": "https://cnb.cool/kun-appstore/kun-appstore/-/releases/download/colder-v1.1.15/colder-1.1.15-b124.ipa",
       "iconURL": "",
       "isLanZouCloud": "0",
@@ -54,7 +54,7 @@
       "type": 1,
       "version": "1.1.15",
       "versionDate": "2026-12-29T06:28:45Z",
-      "versionDescription": "锁屏动态封面重做：1x1方版+3x4竖版都挂（缺版裁切派生），统一重编码H.264宽上限1080无音轨截30秒，QQ取1080档；handler请求记日志。"
+      "versionDescription": "锁屏动态清晰度提高：QQ取最大档、重编码宽上限1440码率提高、Apple取最高清变体；系统变体只有1:1与3:4，上下边为系统呈现。"
     },
     {
       "date": "2026-12-14T00:24:00+08:00",
