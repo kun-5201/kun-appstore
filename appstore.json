@@ -42,19 +42,19 @@
    "versionDescription": "抖音气泡插件：100 款动态气泡，录屏实拍 29、静态加动效 40、原创 28，四指长按出选择页，点一款立即换，本机视觉替换。v1.0.5 修白字没泡底的 bug：皮贴不上时字不改色，解码失败退回默认泡。dylib 文件，需注入抖音使用。"
   },
   {
-   "date": "2026-12-29T10:31:16+08:00",
-   "description": "修3D动态封面恒空：editorialVideo改走amp-api主机取（api主机恒剥该字段，实测最伟大的作品/Midnights）；全平台匹配到的Apple专辑动态封面 App内背景+锁屏动态。",
-   "downloadURL": "https://cnb.cool/kun-appstore/kun-appstore/-/releases/download/colder-v1.1.12/colder-1.1.12-b121.ipa",
+   "date": "2026-12-29T11:07:11+08:00",
+   "description": "酷狗+QQ官方动态封面接入：酷狗dycover方版、QQ dynamicCoverVid竖版3:4，官方优先、无则Apple匹配；App内背景+锁屏动态。",
+   "downloadURL": "https://cnb.cool/kun-appstore/kun-appstore/-/releases/download/colder-v1.1.13/colder-1.1.13-b122.ipa",
    "iconURL": "",
    "isLanZouCloud": "0",
    "lock": "0",
    "name": "colder",
-   "size": 6516740,
+   "size": 6525092,
    "tintColor": "",
    "type": 1,
-   "version": "1.1.12",
+   "version": "1.1.13",
    "versionDate": "2026-12-29",
-   "versionDescription": "修3D动态封面恒空：editorialVideo改走amp-api主机取（api主机恒剥该字段，实测最伟大的作品/Midnights）；全平台匹配到的Apple专辑动态封面 App内背景+锁屏动态。"
+   "versionDescription": "酷狗+QQ官方动态封面接入：酷狗dycover方版、QQ dynamicCoverVid竖版3:4，官方优先、无则Apple匹配；App内背景+锁屏动态。"
   },
   {
    "date": "2026-12-14T00:24:00+08:00",
