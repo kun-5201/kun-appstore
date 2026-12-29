@@ -42,19 +42,19 @@
       "versionDescription": "抖音气泡插件：100 款动态气泡，录屏实拍 29、静态加动效 40、原创 28，四指长按出选择页，点一款立即换，本机视觉替换。v1.0.5 修白字没泡底的 bug：皮贴不上时字不改色，解码失败退回默认泡。dylib 文件，需注入抖音使用。"
     },
     {
-      "date": "2026-12-29T20:30:00+08:00",
-      "description": "关于点击直达免责声明全文，删单独免责声明条目",
-      "downloadURL": "https://cnb.cool/kun-appstore/kun-appstore/-/releases/download/colder-v1.1.23/colder-1.1.23-b132.ipa",
+      "date": "2026-12-29T20:55:00+08:00",
+      "description": "防绕过防护+软件内更新下载+TG反馈+赞助入口",
+      "downloadURL": "https://cnb.cool/kun-appstore/kun-appstore/-/releases/download/colder-v1.1.24/colder-1.1.24-b133.ipa",
       "iconURL": "",
       "isLanZouCloud": "0",
       "lock": "0",
       "name": "colder",
-      "size": 6617729,
+      "size": 6856902,
       "tintColor": "",
       "type": 1,
-      "version": "1.1.23",
-      "versionDate": "2026-12-29T20:30:00+08:00",
-      "versionDescription": "关于点击直达免责声明全文，删单独免责声明条目"
+      "version": "1.1.24",
+      "versionDate": "2026-12-29T20:55:00+08:00",
+      "versionDescription": "防绕过防护+软件内更新下载+TG反馈+赞助入口"
     },
     {
       "date": "2026-12-14T00:24:00+08:00",
