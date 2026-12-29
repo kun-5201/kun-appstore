@@ -42,8 +42,8 @@
    "versionDescription": "抖音气泡插件：100 款动态气泡，录屏实拍 29、静态加动效 40、原创 28，四指长按出选择页，点一款立即换，本机视觉替换。v1.0.5 修白字没泡底的 bug：皮贴不上时字不改色，解码失败退回默认泡。dylib 文件，需注入抖音使用。"
   },
   {
-   "date": "2026-12-29T16:30:00+08:00",
-   "description": "锁屏动态封面修：Apple HLS 两级解析选最高清SDR变体、分片MP4整文件下载、passthrough无损转标准mp4挂锁屏；未挂载12秒重试一次。",
+   "date": "2026-12-29T16:58:00+08:00",
+   "description": "锁屏动态封面照苹果音乐全屏呈现：优先 Apple editorialVideo 资产（主体大无字、边缘与系统延伸融合），网易/酷狗/QQ 官方动态兜底；预览按系统请求尺寸供图，artworkID 稳定，缓存升 v7。",
    "downloadURL": "https://cnb.cool/kun-appstore/kun-appstore/-/releases/download/colder-v1.1.19/colder-1.1.19-b128.ipa",
    "iconURL": "",
    "isLanZouCloud": "0",
@@ -54,7 +54,7 @@
    "type": 1,
    "version": "1.1.19",
    "versionDate": "2026-12-29",
-   "versionDescription": "锁屏动态封面修：Apple HLS 两级解析选最高清SDR变体、分片MP4整文件下载、passthrough无损转标准mp4挂锁屏；未挂载12秒重试一次。"
+   "versionDescription": "锁屏动态封面照苹果音乐全屏呈现：优先 Apple editorialVideo 资产（主体大无字、边缘与系统延伸融合），网易/酷狗/QQ 官方动态兜底；预览按系统请求尺寸供图，artworkID 稳定，缓存升 v7。"
   },
   {
    "date": "2026-12-14T00:24:00+08:00",
