@@ -1,1 +1,1 @@
-{"message": null, "platforms": {"apple": true, "bodian": true, "dj": true, "kugou": true, "lx": true, "netease": true, "qishui": true, "qq": true}, "minVersion": "1.1.22"}
+{"platforms": {"netease": true, "qq": true, "kugou": true, "qishui": true, "bodian": true, "apple": true, "dj": true, "lx": true}, "message": null, "minVersion": "1.1.23"}
